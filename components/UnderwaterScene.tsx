@@ -28,6 +28,9 @@ export default function UnderwaterScene() {
     if (!mount) return;
 
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Keep the prepared decorative image as the default for reduced-motion and touch devices.
+    // These visitors do not need a continuous WebGL loop to read the product introduction.
+    if (reduced || window.matchMedia('(pointer: coarse)').matches) return;
     const scene = new THREE.Scene();
     scene.fog = new THREE.FogExp2(0x020a12, 0.05);
 
@@ -152,11 +155,7 @@ export default function UnderwaterScene() {
     };
     window.addEventListener('resize', onResize);
 
-    if (reduced) {
-      renderer.render(scene, camera);
-    } else {
-      raf = requestAnimationFrame(render);
-    }
+    raf = requestAnimationFrame(render);
 
     return () => {
       cancelAnimationFrame(raf);
@@ -176,5 +175,5 @@ export default function UnderwaterScene() {
     };
   }, []);
 
-  return <div ref={mountRef} className="absolute inset-0" aria-hidden="true" />;
+  return <div ref={mountRef} className="absolute inset-0" aria-hidden="true" style={{ backgroundImage: 'url(/water-atmosphere.svg)', backgroundSize: 'cover', backgroundPosition: 'center' }} />;
 }
