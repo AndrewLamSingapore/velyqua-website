@@ -16,7 +16,7 @@ export default function AquaNow() {
 
   useLayoutEffect(() => {
     const root = rootRef.current;
-    if (!root) return;
+    if (!root || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const ctx = gsap.context(() => {
       gsap.fromTo(
         '[data-spark]',
@@ -57,10 +57,10 @@ export default function AquaNow() {
             <div className="relative flex items-center justify-between border-b border-line/60 px-6 py-4">
               <div className="flex items-center gap-3">
                 <span className="animate-pulse-glow h-2 w-2 rounded-full bg-cyan-glow" />
-                <span className="font-mono text-[11px] tracking-[0.22em] text-ink/80">AQUA NOW</span>
+                <span className="font-mono text-[11px] tracking-[0.22em] text-ink/80">AQUA NOW · EXAMPLE</span>
               </div>
               <span className="rounded-full border border-cyan-glow/40 bg-cyan-glow/10 px-3 py-1 font-mono text-[10px] tracking-[0.16em] text-cyan-glow">
-                ALL CLEAR
+                EXAMPLE: ALL CLEAR
               </span>
             </div>
 

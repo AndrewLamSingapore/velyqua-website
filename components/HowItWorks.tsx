@@ -5,7 +5,7 @@ const steps = [
   {
     n: '01',
     title: 'Observe',
-    desc: 'Log water tests, observations and care actions — or connect a sensor later. Manual entry is complete on its own.',
+    desc: 'Log water tests, observations and care actions. No sensor connection is required; continuous sensing is a research direction.',
   },
   {
     n: '02',

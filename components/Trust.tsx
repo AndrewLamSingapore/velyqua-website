@@ -5,7 +5,7 @@ const commitments = [
   ['Gets more careful as evidence weakens', 'Missing or stale critical data lowers confidence instead of producing false reassurance.'],
   ['Never diagnoses disease', 'VELYQUA supports investigation and care decisions. It does not prescribe treatment or diagnose.'],
   ['Simulations never become records', 'An estimate stays labelled as an estimate until you record the real action yourself.'],
-  ['Private and local-first', 'Your records are saved on-device first, with owner-only cloud sync and full export.'],
+  ['Private and local-first', 'Guest records stay on the current device. Signed-in users can use private account-scoped sync and JSON export.'],
   ['Manual-first by design', 'No sensor is required. Manual tests, observations and care history are complete on their own.'],
   ['Explainable by default', 'Every result shows its reasons, assumptions and limits — you understand the why, not just the what.'],
 ];
@@ -23,7 +23,7 @@ export default function Trust() {
                   Confidence that <span className="serif-accent text-cyan-glow">knows its limits</span>
                 </>
               }
-              description="Premium doesn't mean pretending. VELYQUA's safety boundaries are product decisions, enforced in code and visible in every answer."
+              description="VELYQUA is designed to make limitations visible. The current prototype supports human-led decisions; it does not diagnose, control equipment or establish improved welfare."
             />
           </div>
           <div className="grid gap-4 sm:grid-cols-2">

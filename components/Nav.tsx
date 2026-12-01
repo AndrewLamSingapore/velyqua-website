@@ -57,8 +57,9 @@ export default function Nav() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-foam lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-line text-foam lg:hidden"
             aria-label="Toggle menu"
+            aria-controls="mobile-navigation"
             aria-expanded={open}
           >
             <span className="relative block h-3.5 w-4">
@@ -70,7 +71,7 @@ export default function Nav() {
         </div>
       </nav>
       {open ? (
-        <div className="border-t border-line/50 bg-abyss/95 px-6 py-5 backdrop-blur-md lg:hidden">
+        <div id="mobile-navigation" className="border-t border-line/50 bg-abyss/95 px-6 py-5 backdrop-blur-md lg:hidden">
           <div className="flex flex-col gap-4">
             {links.map((l) => (
               <a

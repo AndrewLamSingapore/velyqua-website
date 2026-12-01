@@ -7,10 +7,10 @@ export default function DigitalTwin() {
   const [temp, setTemp] = useState(25.4);
   const status =
     temp >= 29
-      ? { label: 'Above comfortable range — investigate', tone: 'text-coral', bar: 'bg-coral', chip: 'border-coral/40 bg-coral/10 text-coral' }
+      ? { label: 'Illustrative higher value', tone: 'text-coral', bar: 'bg-coral', chip: 'border-coral/40 bg-coral/10 text-coral' }
       : temp >= 23
-        ? { label: 'Within tropical range', tone: 'text-cyan-glow', bar: 'bg-cyan-glow', chip: 'border-cyan-glow/40 bg-cyan-glow/10 text-cyan-glow' }
-        : { label: 'Below comfortable range — investigate', tone: 'text-amber', bar: 'bg-amber', chip: 'border-amber/40 bg-amber/10 text-amber' };
+        ? { label: 'Illustrative middle value', tone: 'text-cyan-glow', bar: 'bg-cyan-glow', chip: 'border-cyan-glow/40 bg-cyan-glow/10 text-cyan-glow' }
+        : { label: 'Illustrative lower value', tone: 'text-amber', bar: 'bg-amber', chip: 'border-amber/40 bg-amber/10 text-amber' };
 
   return (
     <section id="twin" className="relative scroll-mt-20 overflow-hidden py-24 sm:py-32">
@@ -25,11 +25,11 @@ export default function DigitalTwin() {
                   A living model that <span className="serif-accent text-cyan-glow">remembers</span>
                 </>
               }
-              description="Your tank's digital twin is updated from your own records — water, care, livestock and history. Drag the temperature and watch the model respond, exactly as the real app reasons about a changing tank."
+              description="Explore a simplified concept model using a fictional temperature slider. It does not run the app's decision engine, assess livestock safety, predict outcomes or change any aquarium records."
             />
             <div className="mt-8 flex items-center gap-4">
               <span className="font-display text-5xl font-semibold text-foam">{temp.toFixed(1)}°</span>
-              <span className={`rounded-full border px-3 py-1 font-mono text-[10px] tracking-[0.16em] ${status.chip}`}>{status.label.toUpperCase()}</span>
+              <span role="status" className={`rounded-full border px-3 py-1 font-mono text-[10px] tracking-[0.16em] ${status.chip}`}>{status.label.toUpperCase()}</span>
             </div>
             <div className="mt-8">
               <input
@@ -72,7 +72,7 @@ export default function DigitalTwin() {
               </div>
               <div className="absolute left-4 top-4 flex items-center gap-2">
                 <span className="animate-pulse-glow h-2 w-2 rounded-full bg-cyan-glow" />
-                <span className="font-mono text-[10px] tracking-[0.2em] text-ink/70">FRESHWATER DIGITAL TWIN</span>
+                <span className="font-mono text-[10px] tracking-[0.2em] text-ink/70">CONCEPT MODEL · NOT LIVE</span>
               </div>
               <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between">
                 <div>
@@ -88,7 +88,7 @@ export default function DigitalTwin() {
               </div>
             </div>
             <p className="px-6 py-3 font-mono text-[10px] tracking-[0.12em] text-muted/70">
-              INTERACTIVE ESTIMATE · DEMONSTRATION ONLY · NOT LIVE TANK DATA
+              DEMONSTRATION ONLY · NOT A SPECIES-SPECIFIC SAFE RANGE · NOT LIVE TANK DATA
             </p>
           </div>
         </div>

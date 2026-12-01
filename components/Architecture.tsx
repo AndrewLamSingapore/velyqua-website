@@ -5,7 +5,7 @@ import { gsap } from '@/lib/gsap';
 import SectionHeading from './SectionHeading';
 
 const stages = [
-  { n: '01', title: 'Capture', desc: 'Tap, type, speak or photograph. Every input is confirmed before it moves on.' },
+  { n: '01', title: 'Capture', desc: 'Record manual tests, observations and care actions. Additional capture methods remain research or development unless verified.' },
   { n: '02', title: 'Event ledger', desc: 'Saved first, locally. A deterministic outbox means no partial saves and no silent loss.' },
   {
     n: '03',
@@ -34,7 +34,7 @@ export default function Architecture() {
 
   useLayoutEffect(() => {
     const root = rootRef.current;
-    if (!root) return;
+    if (!root || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const ctx = gsap.context(() => {
       gsap.fromTo(
         '[data-stage]',

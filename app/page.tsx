@@ -6,7 +6,6 @@ import Footer from '@/components/Footer';
 import Hero from '@/components/Hero';
 import HowItWorks from '@/components/HowItWorks';
 import Manifesto from '@/components/Manifesto';
-import Marquee from '@/components/Marquee';
 import Nav from '@/components/Nav';
 import Roadmap from '@/components/Roadmap';
 import Showcase from '@/components/Showcase';
@@ -20,7 +19,6 @@ export default function Home() {
       <main>
         <Hero />
         <Manifesto />
-        <Marquee />
         <HowItWorks />
         <AquaNow />
         <Vision />

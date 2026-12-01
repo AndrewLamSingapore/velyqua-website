@@ -101,3 +101,15 @@
 .animate-floaty {
   animation: floaty 7s ease-in-out infinite;
 }
+
+/* Image-led hero: no continuous WebGL context or hidden first paint. */
+.velyqua-hero-art { position:absolute; inset:0; z-index:-2; }
+.velyqua-hero-shade { z-index:-1; background:linear-gradient(90deg,rgba(1,10,17,.96) 0%,rgba(1,10,17,.83) 42%,rgba(1,10,17,.25) 78%,rgba(1,10,17,.16)),linear-gradient(0deg,#010a11 0%,transparent 38%); }
+@media(max-width:640px) {
+ .velyqua-hero-art { inset:0 0 auto; height:100%; }
+ .velyqua-hero-shade { background:linear-gradient(90deg,rgba(1,10,17,.88),rgba(1,10,17,.65)),linear-gradient(0deg,#010a11 0%,transparent 80%); }
+}
+@media(prefers-reduced-motion:reduce) {
+ html { scroll-behavior:auto; }
+ *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
