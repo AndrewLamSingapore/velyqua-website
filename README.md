@@ -2,7 +2,7 @@
 
 The deployed cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **GSAP** and **Three.js**.
 
-[**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture Studio**](https://velyqua-workspace.five12345.chatgpt.site/) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
+[**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
 
 The site is grounded in the real product: it presents the shipped capabilities (Aqua Now, Quick Update, Tank Memory, Try a Change) and clearly labels research directions (computer vision, precision aquaculture) rather than presenting plans as products.
 
