@@ -71,3 +71,9 @@ docs/           design system + unification plan
 The application supports manual water tests, observations, care history and account-scoped sync. Computer vision, individual-animal histories, physical sensing performance and intervention outcomes remain research and validation goals. Animated values are illustrative. `velyqua.com` and `app.velyqua.com` remain a separate domain plan in these deployment documents; the verified Vercel destinations above remain the public links.
 
 [All repository profiles](https://authority-engine-app.vercel.app/#repositories) · [Application source](https://github.com/AndrewLamSingapore/velyqua) · [Product and deployment evidence](docs/DEPLOYMENT-REPORT.md)
+
+## Cinematic experience standard
+
+[Shared Authority cinematic design standard](https://github.com/AndrewLamSingapore/authority-engine/blob/main/docs/CINEMATIC-STANDARD.md) · [Cinematic showcase source](https://github.com/AndrewLamSingapore/authority-engine/blob/main/src/pages/CinematicShowcase.jsx).
+
+The product introduction is the appropriate surface for underwater imagery, atmospheric depth and visual storytelling. Keep GSAP/Three.js effects optional and retain a static fallback. Any future image-led aquarium or sensor scene is illustrative, not evidence of live measurement or commissioned hardware. Maintain the shared app design tokens, mobile layout and direct application access.
