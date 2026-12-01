@@ -1,6 +1,6 @@
 # VELYQUA — Marketing & product site
 
-The deployed cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **GSAP** and **Three.js**.
+The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **GSAP**. The hero uses original static aquascape artwork instead of continuous WebGL rendering; the legacy Three.js component is retained in source but not loaded by the homepage.
 
 [**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
 
@@ -22,7 +22,7 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 - **Next.js 15** (App Router, React 19, TypeScript strict)
 - **Tailwind CSS 3.4** with design tokens in `tailwind.config.ts`
 - **GSAP 3** (ScrollTrigger) for scroll reveals, the marquee, sparkline and pipeline animations
-- **Three.js** for the bioluminescent hero scene (marine snow + glow orbs + pointer parallax)
+- Original optimised WebP aquascape hero, no WebGL required
 - **next/font** — Space Grotesk (display), Inter (body), IBM Plex Mono (data labels), Instrument Serif (editorial accents)
 
 ## Environment
@@ -63,7 +63,7 @@ docs/           design system + unification plan
 
 - Deep ocean black / midnight navy / bioluminescent cyan / elegant white.
 - Every data surface carries an honesty label (illustrative example, research direction, not live telemetry).
-- `prefers-reduced-motion` is respected (the Three.js scene renders a static frame; the marquee is disabled).
+- Reduced-motion preferences suppress decorative reveal and CSS animations; the hero itself is static.
 - Accessibility: `:focus-visible` ring, aria labels on icon-only controls, high-contrast text on abyss.
 
 ## Current public boundaries

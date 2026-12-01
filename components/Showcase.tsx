@@ -25,7 +25,7 @@ export default function Showcase() {
               A <span className="serif-accent text-cyan-glow">quieter</span> way to keep water
             </>
           }
-          description="Three surfaces, one private record of your tank. Shipped today in the VELYQUA web app."
+          description="Three capabilities available today in the VELYQUA web app. These illustrative interface mock-ups use fictional data, not live readings or actual screenshots."
         />
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <Reveal delay={0}>
