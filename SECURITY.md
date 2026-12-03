@@ -1,0 +1,5 @@
+# Security reporting
+
+This repository is the public marketing site, not the aquarium application or a telemetry store. Do not submit credentials, real aquarium/account records, exploit payloads, or identifying information in public issues. If GitHub's private vulnerability reporting is available, use the repository Security tab and Report a vulnerability. Otherwise request a private reporting channel from the maintainer using the contact link in README, without including sensitive details in the initial request. Availability of private reporting must be verified by the maintainer; no response-time promise is made.
+
+Include the affected URL or version, impact and a minimal reproducible example using fictional data in the agreed private channel. Do not test against other people's accounts or production data. For application-specific issues follow the aquarium application's own SECURITY.md. Never store secrets in NEXT_PUBLIC variables. Deployment workflows and their credentials require separate review; this policy is not a security certification.
