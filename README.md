@@ -8,6 +8,18 @@ The site is grounded in the real product: it presents the shipped capabilities (
 
 This repository is the **marketing surface** of the unified VELYQUA experience. The working aquarium application lives in [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua) and is reached from this site at `NEXT_PUBLIC_APP_URL`.
 
+## How it works — public engine and evidence
+
+**VELYQUA public product introduction — accessible cinematic storytelling, clearly labelled illustrative examples and direct app access.**
+
+**Decision/data flow:** Landing route → explanatory components and illustrative graphics → app or enquiry link. The separate app owns tank records and decision logic.
+
+**Inspect the implementation:** [Page](app/page.tsx), [design tokens](design/tokens.json), [design system](docs/DESIGN-SYSTEM.md), [site links](lib/site.ts).
+
+**Reproduce and understand the limits:** Follow the README build instructions; verify reduced motion and destination links. Animated values are illustrative, not telemetry; no live sensing or custom-domain cutover claimed.
+
+[Public CI history](https://github.com/AndrewLamSingapore/velyqua-website/actions) · [Reviewed source revision](https://github.com/AndrewLamSingapore/velyqua-website/tree/1cf8d6993a765a912339042842e559f3505395ba). Source, CI, deployment and independent outcomes are distinct. Public algorithms and tests are inspectable; private records, secrets and protected runtime contents remain protected. AI-assisted development is not a claim of unaided authorship.
+
 ## Run it
 
 ```bash
