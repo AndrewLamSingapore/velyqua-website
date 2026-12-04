@@ -3,6 +3,11 @@
 @tailwind utilities;
 
 :root {
+  /* Local, platform-native type stacks: no build-time or runtime font download. */
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --abyss: #010a11;
   --deep: #041523;
   --navy: #062a4e;
