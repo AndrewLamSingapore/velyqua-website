@@ -8,6 +8,10 @@ The site is grounded in the real product: it presents the shipped capabilities (
 
 This repository is the **marketing surface** of the unified VELYQUA experience. The working aquarium application lives in [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua) and is reached from this site at `NEXT_PUBLIC_APP_URL`.
 
+## Independent visitor exercise
+
+The homepage includes a browser-local fictional evidence-coverage exercise: change four record availability states, inspect the counts, and understand why missing evidence is not reassurance. This is an educational interaction, not the owning aquarium decision engine or a health assessment. No AI API, account or external backend is needed for the exercise, and no fictional values are saved. To test locally, run `npm ci`, `npm run build`, `npx playwright install chromium`, then `npx playwright test tests/evidence-coverage.spec.ts`. The separate product app owns real records and care decisions. Production acceptance remains separate.
+
 ## Public verification pathway
 
 [Portfolio public Trust Centre](https://authority-engine-app.vercel.app/about#trust) · [Dated public browser audit history](https://github.com/AndrewLamSingapore/authority-engine/actions/workflows/live-public-browser-evidence.yml) · [Ecosystem evidence profile](https://github.com/AndrewLamSingapore).
