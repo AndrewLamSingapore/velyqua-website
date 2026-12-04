@@ -1,6 +1,6 @@
 # VELYQUA — Marketing & product site
 
-The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **GSAP**. The hero uses original static aquascape artwork instead of continuous WebGL rendering; the legacy Three.js component is retained in source but not loaded by the homepage.
+The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **GSAP**. The hero uses original static aquascape artwork instead of continuous WebGL rendering; the unused legacy Three.js component and its dependencies have been retired from active source; the [original implementation](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) remains in Git history.
 
 [**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
 
@@ -68,7 +68,7 @@ This repository is already connected to its existing Vercel project at `velyqua-
 
 ```
 app/            layout, page, globals.css, icon
-components/     Nav, Hero, UnderwaterScene, Manifesto, Marquee, HowItWorks,
+components/     Nav, Hero, Manifesto, Marquee, HowItWorks,
                 AquaNow, Vision, Architecture, DigitalTwin, Showcase, Trust,
                 Roadmap, CTA, Footer + shared primitives
 lib/gsap.ts     single GSAP + ScrollTrigger registration point
@@ -94,7 +94,7 @@ The application supports manual water tests, observations, care history and acco
 
 [Shared Authority cinematic design standard](https://github.com/AndrewLamSingapore/authority-engine/blob/main/docs/CINEMATIC-STANDARD.md) · [Cinematic showcase source](https://github.com/AndrewLamSingapore/authority-engine/blob/main/src/pages/CinematicShowcase.jsx).
 
-The product introduction is the appropriate surface for underwater imagery, atmospheric depth and visual storytelling. Keep GSAP/Three.js effects optional and retain a static fallback. Any future image-led aquarium or sensor scene is illustrative, not evidence of live measurement or commissioned hardware. Maintain the shared app design tokens, mobile layout and direct application access.
+The product introduction is the appropriate surface for underwater imagery, atmospheric depth and visual storytelling. Keep GSAP motion optional and retain the static hero; reintroducing WebGL requires a measured performance and accessibility case. Any future image-led aquarium or sensor scene is illustrative, not evidence of live measurement or commissioned hardware. Maintain the shared app design tokens, mobile layout and direct application access.
 
 <!-- portfolio-cinematic-alignment-20261202 -->
 ## The wider journey — from experience to possibility
