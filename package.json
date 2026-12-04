@@ -9,23 +9,21 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next typegen && tsc --noEmit"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "gsap": "^3.12.7",
-    "next": "^15.5.29",
+    "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "three": "^0.170.0"
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.49.0",
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
-    "@types/three": "^0.170.0",
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.34",
     "tailwindcss": "^3.4.17",

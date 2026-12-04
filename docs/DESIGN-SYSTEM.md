@@ -14,7 +14,7 @@ The site treats the aquarium as a **living system**, not a dashboard. The visual
 - A single **bioluminescent cyan** (`#4AF0E3`, core `#00BFC7`) used sparingly as light — never as decoration.
 - **Elegant white** typography (`#F5FFFF` / `#EAF4F6`) with an **Instrument Serif italic** accent on one word per headline, for editorial warmth against the tech surfaces.
 - **Mono telemetry labels** (`IBM Plex Mono`) for eyebrows, metrics and honesty labels — the "scientific instrument" voice.
-- Distinctive moves instead of template tricks: a real-time WebGL underwater field, hairline grid panels, an animated signal marquee, and evidence labels on every data surface. No glassmorphism, no repetitive card grids.
+- Distinctive moves instead of template tricks: a static underwater image, hairline grid panels, an animated signal marquee, and evidence labels on every data surface. No glassmorphism, no repetitive card grids.
 
 ## 2. Color tokens
 
@@ -55,14 +55,14 @@ Scale: hero `5xl → 7xl → 5.4rem`; section titles `4xl → 5xl`; card titles 
 - **Reusable primitives:** `Wordmark` (logo), `SectionHeading` (eyebrow + title + description), `Reveal` (scroll fade/rise), `Marquee` (signal strip), `panel` surface, `PhoneFrame` (device mock), `Fish` glyph.
 - **Page blueprint:** Hero → Manifesto → Signal marquee → How it works (4-step loop) → Aqua Now (monitoring dashboard) → Computer vision (research) → AI architecture (pipeline) → Digital twin (interactive) → Product showcase (3 app screens) → Trust/boundaries → Research roadmap → CTA → Footer.
 
-## 5. Motion specification (GSAP + Three.js)
+## 5. Motion specification (GSAP)
 
 - **Hero intro:** fade + 26px rise, `power3.out`, 1.1s, 0.12 stagger.
 - **Scroll reveal:** fade + 34px rise, `power3.out`, 1s, `start: 'top 88%'`, once.
 - **Marquee:** `xPercent: -50`, 34s linear, infinite.
 - **Dashboard:** sparkline stroke draw (2s) and confidence-bar width (1.6s) on scroll.
 - **Architecture:** rail `scaleY` 1.4s + stage stagger 0.1.
-- **Hero scene:** 420 additive marine-snow particles + 42 glow orbs, exponential fog, pointer-parallax camera. Renders a static frame under `prefers-reduced-motion`.
+- **Hero scene:** original static WebP aquascape, with no continuous rendering. The former particle scene is retained in Git history.
 
 ## 6. Responsive behaviour
 
@@ -95,5 +95,5 @@ All marketing copy follows the product's own governance voice: *build in public,
 | Tokens | `tailwind.config.ts`, `app/globals.css` |
 | Fonts | `app/layout.tsx` |
 | GSAP registration | `lib/gsap.ts` |
-| Three.js scene | `components/UnderwaterScene.tsx` |
+| Historical WebGL scene (retired) | [Pinned original source](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) |
 | Sections | `components/*.tsx`, assembled in `app/page.tsx` |
