@@ -1,25 +1,8 @@
 import type { Metadata } from 'next';
-import { IBM_Plex_Mono, Instrument_Serif, Inter, Space_Grotesk } from 'next/font/google';
 import './globals.css';
 import { site } from '@/lib/site';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
-
-const body = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' });
-const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', display: 'swap' });
-const mono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-mono',
-  display: 'swap',
-});
-const serif = Instrument_Serif({
-  subsets: ['latin'],
-  weight: '400',
-  style: ['normal', 'italic'],
-  variable: '--font-serif',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -49,11 +32,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${body.variable} ${display.variable} ${mono.variable} ${serif.variable}`}>
+    <html lang="en">
       <body className="font-body">
         {children}
-        <Analytics />
-        <SpeedInsights />
+        {process.env.NEXT_PUBLIC_ENABLE_HOST_ANALYTICS === '1' && <><Analytics /><SpeedInsights /></>}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
