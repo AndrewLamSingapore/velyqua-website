@@ -45,7 +45,7 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 - **Tailwind CSS 3.4** with design tokens in `tailwind.config.ts`
 - **GSAP 3** (ScrollTrigger) for scroll reveals, the marquee, sparkline and pipeline animations
 - Original optimised WebP aquascape hero, no WebGL required
-- **next/font** — Space Grotesk (display), Inter (body), IBM Plex Mono (data labels), Instrument Serif (editorial accents)
+- **Local system typography** — display, body, monospaced data labels and editorial serif accents; no Google font fetch during build or runtime. Actual typefaces vary by operating system.
 
 ## Environment
 
@@ -54,7 +54,11 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 | `NEXT_PUBLIC_SITE_URL` | `https://velyqua-website.vercel.app` | Current canonical / OG / sitemap origin |
 | `NEXT_PUBLIC_APP_URL` | `https://velyqua.vercel.app` | Current application destination; custom-domain cutover requires separate DNS and auth verification |
 
+| `NEXT_PUBLIC_ENABLE_HOST_ANALYTICS` | unset | Explicit opt-in to hosting-specific Vercel Analytics and Speed Insights; not required for site operation |
+
 All links are centralised in `lib/site.ts`.
+
+After dependency installation, the production build and local visitor exercise must run without internet access. System typography replaces the previous remotely fetched fonts; this intentionally trades exact cross-device typography for portable offline builds. Hosting analytics is disabled by default. Existing design tokens and original artwork are retained.
 
 ## Brand & design
 
