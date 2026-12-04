@@ -8,6 +8,12 @@ The site is grounded in the real product: it presents the shipped capabilities (
 
 This repository is the **marketing surface** of the unified VELYQUA experience. The working aquarium application lives in [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua) and is reached from this site at `NEXT_PUBLIC_APP_URL`.
 
+## Public verification pathway
+
+[Portfolio public Trust Centre](https://authority-engine-app.vercel.app/about#trust) · [Dated public browser audit history](https://github.com/AndrewLamSingapore/authority-engine/actions/workflows/live-public-browser-evidence.yml) · [Ecosystem evidence profile](https://github.com/AndrewLamSingapore).
+
+Authority Engine's live browser evidence pipeline captures its public production surface using Chromium and WebKit. Its permanent navigation and recurring checks are tracked in [PR #181](https://github.com/AndrewLamSingapore/authority-engine/pull/181). These links are a shared discovery pathway, not a claim that this repository's latest deployed revision was tested by that pipeline. Inspect the owning project's source, current CI and deployment separately. No private data, runtime authority or product ownership is transferred.
+
 ## How it works — public engine and evidence
 
 **VELYQUA public product introduction — accessible cinematic storytelling, clearly labelled illustrative examples and direct app access.**
