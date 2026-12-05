@@ -3,6 +3,7 @@ import AquaNow from '@/components/AquaNow';
 import CTA from '@/components/CTA';
 import DigitalTwin from '@/components/DigitalTwin';
 import Footer from '@/components/Footer';
+import EvidenceCoverage from '@/components/EvidenceCoverage';
 import Hero from '@/components/Hero';
 import HowItWorks from '@/components/HowItWorks';
 import Manifesto from '@/components/Manifesto';
@@ -21,6 +22,7 @@ export default function Home() {
         <Manifesto />
         <HowItWorks />
         <AquaNow />
+        <EvidenceCoverage />
         <Vision />
         <Architecture />
         <DigitalTwin />

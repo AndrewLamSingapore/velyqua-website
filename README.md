@@ -8,6 +8,10 @@ The site is grounded in the real product: it presents the shipped capabilities (
 
 This repository is the **marketing surface** of the unified VELYQUA experience. The working aquarium application lives in [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua) and is reached from this site at `NEXT_PUBLIC_APP_URL`.
 
+## Independent visitor exercise
+
+The homepage includes a browser-local fictional evidence-coverage exercise: change four record availability states, inspect the counts, and understand why missing evidence is not reassurance. This is an educational interaction, not the owning aquarium decision engine or a health assessment. No AI API, account or external backend is needed for the exercise, and no fictional values are saved. To test locally, run `npm ci`, `npm run build`, `npx playwright install chromium`, then `npx playwright test tests/evidence-coverage.spec.ts`. The separate product app owns real records and care decisions. Production acceptance remains separate.
+
 ## Public verification pathway
 
 [Portfolio public Trust Centre](https://authority-engine-app.vercel.app/about#trust) · [Dated public browser audit history](https://github.com/AndrewLamSingapore/authority-engine/actions/workflows/live-public-browser-evidence.yml) · [Ecosystem evidence profile](https://github.com/AndrewLamSingapore).
@@ -20,7 +24,7 @@ Authority Engine's live browser evidence pipeline captures its public production
 
 **Decision/data flow:** Landing route → explanatory components and illustrative graphics → app or enquiry link. The separate app owns tank records and decision logic.
 
-**Inspect the implementation:** [Page](app/page.tsx), [design tokens](design/tokens.json), [design system](docs/DESIGN-SYSTEM.md), [site links](lib/site.ts).
+**Inspect the implementation:** [Page](app/(en)/page.tsx), [design tokens](design/tokens.json), [design system](docs/DESIGN-SYSTEM.md), [site links](lib/site.ts).
 
 **Reproduce and understand the limits:** Follow the README build instructions; verify reduced motion and destination links. Animated values are illustrative, not telemetry; no live sensing or custom-domain cutover claimed.
 
@@ -37,11 +41,11 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 
 ## Stack
 
-- **Next.js 15** (App Router, React 19, TypeScript strict)
+- **Next.js 16** (App Router, React 19, TypeScript strict)
 - **Tailwind CSS 3.4** with design tokens in `tailwind.config.ts`
 - **GSAP 3** (ScrollTrigger) for scroll reveals, the marquee, sparkline and pipeline animations
 - Original optimised WebP aquascape hero, no WebGL required
-- **next/font** — Space Grotesk (display), Inter (body), IBM Plex Mono (data labels), Instrument Serif (editorial accents)
+- **Local system typography** — display, body, monospaced data labels and editorial serif accents; no Google font fetch during build or runtime. Actual typefaces vary by operating system.
 
 ## Environment
 
@@ -50,7 +54,11 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 | `NEXT_PUBLIC_SITE_URL` | `https://velyqua-website.vercel.app` | Current canonical / OG / sitemap origin |
 | `NEXT_PUBLIC_APP_URL` | `https://velyqua.vercel.app` | Current application destination; custom-domain cutover requires separate DNS and auth verification |
 
+| `NEXT_PUBLIC_ENABLE_HOST_ANALYTICS` | unset | Explicit opt-in to hosting-specific Vercel Analytics and Speed Insights; not required for site operation |
+
 All links are centralised in `lib/site.ts`.
+
+After dependency installation, the production build and local visitor exercise must run without internet access. System typography replaces the previous remotely fetched fonts; this intentionally trades exact cross-device typography for portable offline builds. Hosting analytics is disabled by default. Existing design tokens and original artwork are retained.
 
 ## Brand & design
 
@@ -105,3 +113,7 @@ The public cinematic introduction to VELYQUA; the aquarium application owns its 
 
 Sky Tablet's Project Genesis and Authority Engine's updated cinematic journey have been merged in source; deployment and independent acceptance remain separate. Each product retains ownership of its source, data, runtime and release gates. No new private integration, commercial availability or verified outcome is implied by this narrative alignment.
 <!-- /portfolio-cinematic-alignment-20261202 -->
+
+## 中文产品介绍 · Chinese overview
+
+`/zh-CN` has a dedicated Chinese root layout, metadata, language navigation, translated product/research boundaries, and the same EvidenceCoverage component as English. No analytics is loaded on this route. The original English page and app remain separate. Candidate-only; manual language review, accessibility and mainland carrier verification remain required.

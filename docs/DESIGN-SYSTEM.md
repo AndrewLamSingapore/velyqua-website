@@ -93,7 +93,7 @@ All marketing copy follows the product's own governance voice: *build in public,
 | Concern | File(s) |
 | --- | --- |
 | Tokens | `tailwind.config.ts`, `app/globals.css` |
-| Fonts | `app/layout.tsx` |
+| Fonts | `app/(en)/layout.tsx / app/(zh)/layout.tsx` |
 | GSAP registration | `lib/gsap.ts` |
 | Historical WebGL scene (retired) | [Pinned original source](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) |
-| Sections | `components/*.tsx`, assembled in `app/page.tsx` |
+| Sections | `components/*.tsx`, assembled in `app/(en)/page.tsx` |
