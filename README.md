@@ -24,7 +24,7 @@ Authority Engine's live browser evidence pipeline captures its public production
 
 **Decision/data flow:** Landing route → explanatory components and illustrative graphics → app or enquiry link. The separate app owns tank records and decision logic.
 
-**Inspect the implementation:** [Page](app/page.tsx), [design tokens](design/tokens.json), [design system](docs/DESIGN-SYSTEM.md), [site links](lib/site.ts).
+**Inspect the implementation:** [Page](app/(en)/page.tsx), [design tokens](design/tokens.json), [design system](docs/DESIGN-SYSTEM.md), [site links](lib/site.ts).
 
 **Reproduce and understand the limits:** Follow the README build instructions; verify reduced motion and destination links. Animated values are illustrative, not telemetry; no live sensing or custom-domain cutover claimed.
 
@@ -41,7 +41,7 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 
 ## Stack
 
-- **Next.js 15** (App Router, React 19, TypeScript strict)
+- **Next.js 16** (App Router, React 19, TypeScript strict)
 - **Tailwind CSS 3.4** with design tokens in `tailwind.config.ts`
 - **GSAP 3** (ScrollTrigger) for scroll reveals, the marquee, sparkline and pipeline animations
 - Original optimised WebP aquascape hero, no WebGL required
@@ -113,3 +113,7 @@ The public cinematic introduction to VELYQUA; the aquarium application owns its 
 
 Sky Tablet's Project Genesis and Authority Engine's updated cinematic journey have been merged in source; deployment and independent acceptance remain separate. Each product retains ownership of its source, data, runtime and release gates. No new private integration, commercial availability or verified outcome is implied by this narrative alignment.
 <!-- /portfolio-cinematic-alignment-20261202 -->
+
+## 中文产品介绍 · Chinese overview
+
+`/zh-CN` has a dedicated Chinese root layout, metadata, language navigation, translated product/research boundaries, and the same EvidenceCoverage component as English. No analytics is loaded on this route. The original English page and app remain separate. Candidate-only; manual language review, accessibility and mainland carrier verification remain required.

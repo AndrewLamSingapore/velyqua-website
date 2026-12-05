@@ -11,5 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 1,
     },
+    { url: new URL('/zh-CN', site.url).href, changeFrequency: 'monthly', priority: 0.9 },
   ];
 }

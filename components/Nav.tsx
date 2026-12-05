@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import Wordmark from './Wordmark';
 import { site } from '@/lib/site';
 
@@ -46,6 +47,7 @@ export default function Nav() {
           ))}
         </div>
         <div className="flex items-center gap-3">
+          <Link href="/zh-CN" lang="zh-CN" hrefLang="zh-CN" className="inline-flex min-h-11 items-center text-sm text-cyan-glow">简体中文</Link>
           <a
             href={site.appUrl}
             target="_blank"

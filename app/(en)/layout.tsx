@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import './globals.css';
+import '../globals.css';
 import { site } from '@/lib/site';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   description:
     'Observe subtle change. VELYQUA turns your water tests, observations and care history into one calm, private picture of your aquarium.',
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', languages: { en: '/', 'zh-CN': '/zh-CN' } },
   openGraph: {
     type: 'website',
     url: site.url,
