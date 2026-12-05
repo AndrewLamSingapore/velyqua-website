@@ -27,7 +27,7 @@ export default function ChineseHome(){
     <div aria-hidden="true" className="velyqua-hero-art"><Image src={aquascape} alt="" fill priority unoptimized sizes="100vw" className="object-cover object-[66%_50%]"/></div><div aria-hidden="true" className="velyqua-hero-shade pointer-events-none absolute inset-0"/>
     <div className="relative mx-auto flex min-h-[540px] max-w-site flex-col justify-end px-5 py-14 sm:px-10 sm:py-24">
      <p className="mb-4 text-sm font-semibold text-cyan-glow">维澜 · 水生环境智能</p>
-     <h1 className="max-w-4xl text-[clamp(2.6rem,7vw,5.6rem)] font-semibold leading-tight text-foam">洞察微澜，<span className="block text-cyan-glow">守护水境。</span></h1>
+     <h1 aria-label="洞察微澜，守护水境。" className="max-w-4xl text-[clamp(2.6rem,7vw,5.6rem)] font-semibold leading-tight text-foam">洞察微澜，<span className="block text-cyan-glow">守护水境。</span></h1>
      <p className="mt-5 max-w-xl text-lg leading-relaxed text-foam">了解发生了什么。把水质检测、日常观察与照护历史集中记录，用清晰的证据辅助判断。</p>
      <div className="mt-7 flex flex-wrap gap-3"><a href={site.appUrl} className="inline-flex min-h-12 items-center rounded-full bg-foam px-6 py-3 font-semibold text-abyss">打开维澜应用</a><a href="#evidence-coverage" className="inline-flex min-h-12 items-center rounded-full border border-cyan-glow bg-abyss/80 px-6 py-3 font-semibold text-cyan-glow">体验证据实验</a></div>
      <p className="mt-5 max-w-xl text-sm text-foam">人工记录优先 · 访客本机记录 · 账号私有同步。背景为概念艺术，不是实时鱼缸影像。</p>
