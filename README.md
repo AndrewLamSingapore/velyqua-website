@@ -1,5 +1,7 @@
 # VELYQUA — Marketing & product site
 
+> 简体中文：[README.zh-CN.md](README.zh-CN.md)
+
 The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **GSAP**. The hero uses original static aquascape artwork instead of continuous WebGL rendering; the unused legacy Three.js component and its dependencies have been retired from active source; the [original implementation](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) remains in Git history.
 
 [**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
