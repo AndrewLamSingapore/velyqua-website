@@ -34,7 +34,7 @@ export default function Footer() {
           </div>
           {groups.map((g) => (
             <div key={g.title}>
-              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted">{g.title}</p>
+              <p className="font-mono text-sm uppercase tracking-[0.22em] text-muted">{g.title}</p>
               <ul className="mt-5 space-y-3">
                 {g.links.map(([label, href]) => (
                   <li key={label}>
@@ -47,7 +47,7 @@ export default function Footer() {
             </div>
           ))}
         </div>
-        <div className="mt-14 flex flex-col gap-3 border-t border-line/50 pt-6 font-mono text-[10px] tracking-[0.16em] text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-3 border-t border-line/50 pt-6 font-mono text-sm tracking-[0.16em] text-muted sm:flex-row sm:items-center sm:justify-between">
           <span>VELYQUA 维澜 · © 2026 ANDREW LAM</span>
           <span>INTELLIGENCE FOR LIVING WATER</span>
         </div>
