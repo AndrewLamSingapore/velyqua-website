@@ -118,3 +118,23 @@
  html { scroll-behavior:auto; }
  *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
+
+/* Public shell alignment; aquatic illustration and semantic research colours stay intact. */
+body{background:#000000;color:#FFFFFF;font-size:1.0625rem;line-height:1.65}
+header{background:#000000;border-color:#303030}
+header nav a, #mobile-navigation a{font-size:1rem;letter-spacing:.02em;min-height:44px;display:inline-flex;align-items:center}
+header nav button{border-color:#777777}
+header nav a:not([class*="bg-foam"]),#mobile-navigation a:not([class*="bg-foam"]){color:#FFFFFF}
+header a[class*="bg-foam"]{background:#FFFFFF;color:#000000}
+header a[class*="bg-foam"]:hover{background:#E6E6E6}
+#mobile-navigation{background:#0B0B0B;border-color:#303030}
+:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+.eyebrow{font-size:.875rem;letter-spacing:.06em;line-height:1.5}
+#top .display,#top .display .serif-accent{color:#FFFFFF}
+#top a[class*="bg-foam"]{background:#FFFFFF;color:#000000}
+#top a[class*="border-foam"]{background:#0B0B0B;color:#FFFFFF;border-color:#777777;font-size:1rem}
+.velyqua-hero-shade{background:linear-gradient(90deg,#000000f5 0%,#000000d9 42%,#00000040 78%,#00000029),linear-gradient(0deg,#000000 0%,transparent 38%)}
+footer{background:#000000;color:#B3B3B3;border-color:#303030}
+footer a{color:#FFFFFF}
+@media(max-width:640px){.velyqua-hero-shade{background:linear-gradient(90deg,#000000e0,#000000a6),linear-gradient(0deg,#000000 0%,transparent 80%)}}
+html[lang=zh-CN] body{font-size:1.125rem;line-height:1.75}

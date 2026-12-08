@@ -40,7 +40,7 @@ export default function Nav() {
             <a
               key={l.href}
               href={l.href}
-              className="font-mono text-[12px] tracking-[0.14em] text-muted transition hover:text-cyan-glow"
+              className="font-mono text-base tracking-normal text-muted transition hover:text-cyan-glow"
             >
               {l.label}
             </a>
@@ -52,7 +52,7 @@ export default function Nav() {
             href={site.appUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden rounded-full bg-foam px-5 py-2 font-display text-xs font-semibold text-abyss transition hover:bg-cyan-glow sm:block"
+            className="hidden rounded-full bg-foam px-5 py-2 font-display text-base font-semibold text-abyss transition hover:bg-cyan-glow sm:block"
           >
             Open VELYQUA
           </a>
@@ -80,7 +80,7 @@ export default function Nav() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="font-mono text-sm tracking-[0.12em] text-ink/80"
+                className="font-mono text-base tracking-normal text-ink/80"
               >
                 {l.label}
               </a>
@@ -89,7 +89,7 @@ export default function Nav() {
               href={site.appUrl}
               target="_blank"
               rel="noreferrer"
-              className="mt-1 rounded-full bg-foam px-5 py-2.5 text-center font-display text-sm font-semibold text-abyss"
+              className="mt-1 rounded-full bg-foam px-5 py-2.5 text-center font-display text-base font-semibold text-abyss"
             >
               Open VELYQUA
             </a>

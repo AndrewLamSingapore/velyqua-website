@@ -20,17 +20,17 @@ export default function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a href={site.appUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center rounded-full bg-foam px-7 py-3 font-display text-base font-semibold text-abyss transition hover:bg-cyan-glow">Open VELYQUA</a>
-            <a href="#how" className="inline-flex min-h-14 items-center rounded-full border border-foam/50 bg-abyss/60 px-6 py-3 font-display text-sm font-semibold text-foam hover:border-cyan-glow">See how it works</a>
+            <a href="#how" className="inline-flex min-h-14 items-center rounded-full border border-foam/50 bg-abyss/60 px-6 py-3 font-display text-base font-semibold text-foam hover:border-cyan-glow">See how it works</a>
           </div>
           <p className="mt-6 max-w-lg text-sm leading-relaxed text-foam">Manual-first · Guest records on this device · Private sync with an account</p>
-          <p className="mt-3 text-xs text-foam/90">Conceptual aquascape artwork — not a live tank or camera feed.</p>
+          <p className="mt-3 text-sm text-foam/90">Conceptual aquascape artwork — not a live tank or camera feed.</p>
         </div>
       </div>
       <div className="border-y border-line/70 bg-deep">
         <div className="mx-auto grid max-w-site grid-cols-1 gap-px px-6 py-5 sm:grid-cols-3 sm:px-10">
-          <div className="py-2"><p className="font-mono text-xs text-cyan-glow">AVAILABLE TODAY</p><p className="mt-1 text-sm text-foam">Water tests, observations, care history</p></div>
-          <div className="py-2"><p className="font-mono text-xs text-cyan-glow">HUMAN-LED</p><p className="mt-1 text-sm text-foam">Explainable rules and estimates</p></div>
-          <div className="py-2"><p className="font-mono text-xs text-amber">RESEARCH DIRECTION</p><p className="mt-1 text-sm text-foam">Sensor fusion and camera-derived behaviour</p></div>
+          <div className="py-2"><p className="font-mono text-sm text-cyan-glow">AVAILABLE TODAY</p><p className="mt-1 text-sm text-foam">Water tests, observations, care history</p></div>
+          <div className="py-2"><p className="font-mono text-sm text-cyan-glow">HUMAN-LED</p><p className="mt-1 text-sm text-foam">Explainable rules and estimates</p></div>
+          <div className="py-2"><p className="font-mono text-sm text-amber">RESEARCH DIRECTION</p><p className="mt-1 text-sm text-foam">Sensor fusion and camera-derived behaviour</p></div>
         </div>
       </div>
     </section>
