@@ -9,7 +9,7 @@ export default function Wordmark({ className = '' }: { className?: string }) {
       </svg>
       <span className="flex flex-col leading-none">
         <span className="font-display text-[14px] font-semibold tracking-[0.24em]">VELYQUA</span>
-        <span className="mt-0.5 font-mono text-[10px] tracking-[0.34em] text-cyan-glow/75">维澜</span>
+        <span className="mt-0.5 font-mono text-sm leading-normal tracking-[0.16em] text-cyan-glow/75">维澜</span>
       </span>
     </span>
   );
