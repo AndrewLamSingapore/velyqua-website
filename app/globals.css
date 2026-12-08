@@ -138,3 +138,18 @@ footer{background:#000000;color:#B3B3B3;border-color:#303030}
 footer a{color:#FFFFFF}
 @media(max-width:640px){.velyqua-hero-shade{background:linear-gradient(90deg,#000000e0,#000000a6),linear-gradient(0deg,#000000 0%,transparent 80%)}}
 html[lang=zh-CN] body{font-size:1.125rem;line-height:1.75}
+
+
+/* Measured public typography: keep diagrams, evidence labels and captions readable.
+   Applies to existing Tailwind micro-label utilities, without changing data or imagery. */
+[class~="text-[8px]"],[class~="text-[9px]"],[class~="text-[10px]"],[class~="text-[11px]"] {
+  font-size: .875rem;
+  line-height: 1.5;
+  letter-spacing: .035em;
+  overflow-wrap: anywhere;
+}
+header a [class~="text-[10px]"],footer a [class~="text-[10px]"] {font-size:.875rem;line-height:1.35}
+@media(max-width:640px){
+  [class~="text-[8px]"],[class~="text-[9px]"],[class~="text-[10px]"],[class~="text-[11px]"]{letter-spacing:normal}
+  span[class~="-top-6"][class~="absolute"]{position:static;display:inline-block;max-width:100%;margin-bottom:.5rem}
+}
