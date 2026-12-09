@@ -119,3 +119,8 @@ Sky Tablet's Project Genesis and Authority Engine's updated cinematic journey ha
 ## 中文产品介绍 · Chinese overview
 
 `/zh-CN` has a dedicated Chinese root layout, metadata, language navigation, translated product/research boundaries, and the same EvidenceCoverage component as English. No analytics is loaded on this route. The original English page and app remain separate. Candidate-only; manual language review, accessibility and mainland carrier verification remain required.
+
+
+## Technical interview and independent reproduction
+
+[Technical assessment, reproduction exercise and reviewer criteria](TECHNICAL_ASSESSMENT.md). Independent execution and interview results are not yet certified.
