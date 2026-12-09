@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import '../globals.css';
 import { site } from '@/lib/site';
 import { Analytics } from '@vercel/analytics/react';
@@ -30,7 +31,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  if (process.env.NEXT_EXPORT !== '1') await connection();
   return (
     <html lang="en">
       <body className="font-body">
