@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import '../globals.css';
 import { site } from '@/lib/site';
 
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
  alternates: {canonical:'/zh-CN', languages:{en:'/', 'zh-CN':'/zh-CN'}},
  openGraph:{type:'website',locale:'zh_CN',siteName:'VELYQUA 维澜',title:'维澜｜洞察微澜，守护水境',description:'人工记录优先，证据支持判断。',url:'/zh-CN',images:[{url:'/og.png',width:1200,height:630,alt:'VELYQUA 维澜'}]},
 };
-export default function ChineseLayout({children}:{children:React.ReactNode}){
+export default async function ChineseLayout({children}:{children:React.ReactNode}){
+  if (process.env.NEXT_EXPORT !== '1') await connection();
  return <html lang="zh-CN"><body className="font-body">{children}</body></html>;
 }

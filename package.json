@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/build-hosted-or-export.mjs",
     "start": "next start",
     "lint": "next typegen && tsc --noEmit"
   },
