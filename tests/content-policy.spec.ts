@@ -44,3 +44,23 @@ test('hosted English and Chinese pages enforce fresh script nonces and hydrate',
     expect(errors).toEqual([]);
   }
 });
+
+
+test('translated public pages declare matching canonical and structured discovery data', async ({ page, request }) => {
+  for (const path of ['/', '/zh-CN']) {
+    await page.goto(path);
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+    expect(canonical).toBeTruthy();
+    const url = new URL(canonical!);
+    expect(url.pathname).toBe(path);
+    for (const [locale, expectedPath] of [['en','/'], ['zh-CN','/zh-CN']]) {
+      const alternate = await page.locator('link[rel="alternate"][hreflang="'+locale+'"]').getAttribute('href');
+      expect(alternate).toBe(new URL(expectedPath,url.origin).href);
+    }
+    const data = await page.locator('script[type="application/ld+json"]').evaluateAll(nodes => nodes.map(node => JSON.parse(node.textContent || '{}')));
+    expect(data.some(item => item.url === canonical && item.inLanguage === (path === '/' ? 'en' : 'zh-CN'))).toBeTruthy();
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content','summary_large_image');
+    const sitemap = await (await request.get('/sitemap.xml')).text();
+    expect(sitemap).toContain('<loc>'+canonical+'</loc>');
+  }
+});
