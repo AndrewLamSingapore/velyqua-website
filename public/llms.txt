@@ -1,0 +1,11 @@
+# VELYQUA · 维澜
+
+> Public marketing surface for manual-first aquarium observations and care history. Physical sensing, AI monitoring and commercial outcomes remain in research or qualification.
+
+## Public navigation
+- [English product introduction](https://velyqua-website.vercel.app/)
+- [中文产品介绍](https://velyqua-website.vercel.app/zh-CN)
+- [Owning source, tests and limitations](https://github.com/AndrewLamSingapore/velyqua-website)
+- [Portfolio evidence and contact](https://authority-engine-app.vercel.app/)
+
+This optional navigation guide does not establish indexing, AI ingestion, current deployment acceptance or customer outcomes. Public source, CI and deployment are separate.
