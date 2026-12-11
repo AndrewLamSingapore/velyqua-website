@@ -15,17 +15,17 @@ export default function MeasurementAgreement({ locale = 'en' }: { locale?: 'en' 
       <p className="mt-2 text-ink/80">{t('Explore fictional numerical intervals, not real water readings. Change the difference between the readings and the width of the second interval.', '探索虚构数值区间，而非真实水质读数。调整读数差值及第二个区间的宽度。')}</p>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <label className="block text-foam">{t('Reading difference', '读数差值')}
-          <select className="mt-2 block min-h-11 w-full rounded-lg border border-line bg-deep p-2" value={offset} onChange={event => setOffset(Number(event.target.value))}>
+          <select className="mt-2 block min-h-11 w-full rounded-lg border border-line bg-deep p-2" value={offset} onChange={event => { const value = Number(event.target.value); if ([0,2,4].includes(value)) setOffset(value); }}>
             {[0,2,4].map(value => <option key={value} value={value}>{value}</option>)}
           </select>
         </label>
         <label className="block text-foam">{t('Second interval half-width', '第二个区间半宽')}
-          <select className="mt-2 block min-h-11 w-full rounded-lg border border-line bg-deep p-2" value={uncertainty} onChange={event => setUncertainty(Number(event.target.value))}>
+          <select className="mt-2 block min-h-11 w-full rounded-lg border border-line bg-deep p-2" value={uncertainty} onChange={event => { const value = Number(event.target.value); if ([1,2,3].includes(value)) setUncertainty(value); }}>
             {[1,2,3].map(value => <option key={value} value={value}>{value}</option>)}
           </select>
         </label>
       </div>
-      <div role="status" aria-live="polite" className="mt-4 rounded-lg border border-line/60 p-4">
+      <div aria-live="polite" className="mt-4 rounded-lg border border-line/60 p-4">
         <p className="font-medium text-cyan-glow">{row.overlap ? t('Intervals overlap', '区间重叠') : t('Intervals do not overlap', '区间不重叠')}</p>
         <p className="mt-2 text-ink/80">{t('Reference interval', '参考区间')}: [{row.reference.join(', ')}]</p>
         <p className="text-ink/80">{t('Second interval', '第二个区间')}: [{row.comparison.join(', ')}]</p>
