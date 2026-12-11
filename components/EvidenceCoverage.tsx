@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { site } from '@/lib/site';
+import MeasurementAgreement from './MeasurementAgreement';
 
 const labels = ['pH', 'Dissolved oxygen', 'Temperature', 'TDS'] as const;
 type Availability = 'recent' | 'stale' | 'missing';
@@ -43,6 +44,7 @@ export default function EvidenceCoverage({ locale = 'en' }: { locale?: 'en' | 'z
           </div>
           <p className="mt-4 text-sm text-ink/65">{t("Nothing is sent or saved by this exercise. For actual water records and the owning decision rules, open the separate VELYQUA application.","本练习不会发送或保存记录。真实水质记录和照护规则请使用独立的维澜应用。")}</p>
           <a className="mt-4 inline-block rounded-full border border-cyan-glow px-5 py-3 text-cyan-glow" href={site.appUrl}>{t("Open the aquarium application ↗","打开维澜应用（现有界面）↗")}</a>
+          <MeasurementAgreement locale={locale} />
         </div>
       </div>
     </section>
