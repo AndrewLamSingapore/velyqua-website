@@ -1,33 +1,28 @@
-"""Generate the website's fictional measurement-agreement teaching fixtures."""
+"""Generate or check the canonical Python-owned fictional teaching fixtures."""
 import argparse
-import json
 from pathlib import Path
+import sys
 
-OUTPUT = Path(__file__).resolve().parents[1] / "lib" / "measurement-agreement.json"
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from website_core.measurement_agreement import fixture_bytes, fixtures, verify_fixtures
 
-
-def fixtures():
-    rows = []
-    for offset in (0, 2, 4):
-        for uncertainty in (1, 2, 3):
-            reference = [9, 11]
-            comparison = [10+offset-uncertainty, 10+offset+uncertainty]
-            overlap = max(reference[0], comparison[0]) <= min(reference[1], comparison[1])
-            rows.append(dict(offset=offset, uncertainty=uncertainty,
-                             reference=reference, comparison=comparison, overlap=overlap))
-    return rows
+OUTPUT = ROOT / "lib" / "measurement-agreement.json"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    content = json.dumps(fixtures(), indent=2) + "\n"
-    if args.check:
-        if OUTPUT.read_text(encoding="utf-8") != content:
-            parser.exit(1, "Generated measurement fixtures differ\n")
-    else:
-        OUTPUT.write_text(content, encoding="utf-8")
+    try:
+        if args.check:
+            verify_fixtures(ROOT)
+        else:
+            if OUTPUT.is_symlink():
+                raise RuntimeError("Refusing to overwrite a symlink")
+            OUTPUT.write_bytes(fixture_bytes())
+    except (OSError, RuntimeError) as exc:
+        parser.exit(1, str(exc) + "\n")
 
 
 if __name__ == "__main__":
