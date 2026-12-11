@@ -1,5 +1,18 @@
 # VELYQUA —— 营销与产品网站
 
+> English: [README.md](README.md)
+
+## 初次访问
+
+这是 VELYQUA（维澜）的公开产品介绍网站，而非水族应用本身。它说明照护流程、展示证据覆盖情况，并引导访客进入实际应用。
+
+[产品介绍](https://velyqua-website.vercel.app/) · [打开应用](https://velyqua.vercel.app/) · [应用源码](https://github.com/AndrewLamSingapore/velyqua)
+
+**当前边界：** 网站示意图不是实时遥测；鱼缸记录与照护决策归独立应用所有。
+
+[浏览完整作品集](https://github.com/AndrewLamSingapore/AndrewLamSingapore/blob/main/README.zh-CN.md#精选项目)。
+
+
 **VELYQUA 维澜**（“活水智能”）的电影级产品网站，使用 **Next.js（App Router）**、**TypeScript**、**Tailwind CSS** 与 **GSAP** 构建。主视觉使用原创静态水景插画，而非连续的 WebGL 渲染；未使用的旧版 Three.js 组件及其依赖已从活动源码中退役；[原始实现](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) 仍保留在 Git 历史中。
 
 [**了解 VELYQUA**](https://velyqua-website.vercel.app/) · [**打开水族应用**](https://velyqua.vercel.app/) · [**架构决策**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**作品集与联系**](https://authority-engine-app.vercel.app/velyqua)
