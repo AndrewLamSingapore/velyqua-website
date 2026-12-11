@@ -9,6 +9,10 @@ import shutil
 import subprocess
 import sys
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from website_core.measurement_agreement import verify_fixtures
+
 
 def build(root, command, env):
     source = root / "proxy.ts"
@@ -29,6 +33,11 @@ def build(root, command, env):
             parked.rename(source)
 
 
+def qualified_build(root, command, env):
+    verify_fixtures(root)
+    return build(root, command, env)
+
+
 def main():
     root = Path(__file__).resolve().parents[1]
     node = shutil.which("node")
@@ -36,7 +45,7 @@ def main():
         print("Node.js is required for the Next.js build", file=sys.stderr)
         return 1
     try:
-        status = build(root, [node, "node_modules/next/dist/bin/next", "build"], os.environ.copy())
+        status = qualified_build(root, [node, "node_modules/next/dist/bin/next", "build"], os.environ.copy())
         return status if status >= 0 else 128 - status
     except (OSError, RuntimeError) as exc:
         print(f"Build preparation failed: {exc}", file=sys.stderr)
