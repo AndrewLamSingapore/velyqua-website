@@ -27,6 +27,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm run test:build-controller
+      - run: python3 -m unittest discover -s scripts -p test_measurement_agreement.py -v
       - name: Verify generated science fixtures
         run: python3 scripts/generate_measurement_agreement.py --check
       - run: npm ci
