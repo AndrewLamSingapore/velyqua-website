@@ -13,10 +13,10 @@ export const metadata: Metadata = {
   },
   description:
     'Observe subtle change. VELYQUA turns your water tests, observations and care history into one calm, private picture of your aquarium.',
-  alternates: { canonical: '/', languages: { en: '/', 'zh-CN': '/zh-CN' } },
+  alternates: { canonical: new URL('/', site.url).href, languages: { en: new URL('/', site.url).href, 'zh-CN': new URL('/zh-CN', site.url).href } },
   openGraph: {
     type: 'website',
-    url: site.url,
+    url: new URL('/', site.url).href,
     siteName: site.name,
     title: 'VELYQUA — Intelligence for Living Water',
     description:
@@ -44,9 +44,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'WebSite',
+              inLanguage: 'en',
               name: `${site.name} · ${site.localised}`,
               alternateName: site.tagline,
-              url: site.url,
+              url: new URL('/', site.url).href,
               description: 'Intelligence for living water. Observe subtle change and support better care decisions.',
             }),
           }}
