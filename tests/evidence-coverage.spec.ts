@@ -31,3 +31,34 @@ test('Chinese overview has a native document language and shared interactive cov
  await page.getByRole('navigation',{name:'主要导航'}).getByRole('link',{name:'English',exact:true}).click();
  await expect(page.locator('html')).toHaveAttribute('lang','en');
 });
+
+
+test('fictional evidence changes remain local and reset on reload', async ({ page }) => {
+  await page.goto('/');
+  const lab = page.locator('#evidence-coverage');
+  await expect(lab.getByRole('status')).toContainText('4 / 4 recent records');
+
+  const snapshot = () => page.evaluate(() => ({
+    local: Object.entries(localStorage).sort(),
+    session: Object.entries(sessionStorage).sort(),
+  }));
+  const before = await snapshot();
+  const requests: string[] = [];
+  page.on('request', request => {
+    const type = request.resourceType();
+    if (type === 'xhr' || type === 'fetch' || !['GET', 'HEAD'].includes(request.method())) {
+      requests.push(type + ':' + request.method());
+    }
+  });
+
+  await lab.getByLabel('Dissolved oxygen availability').selectOption('missing');
+  await lab.getByLabel('Temperature availability').selectOption('stale');
+  await expect(lab.getByRole('status')).toContainText('2 / 4 recent records');
+  await expect(lab.getByRole('status')).toContainText('1 stale · 1 missing');
+  expect(await snapshot()).toEqual(before);
+  expect(requests).toEqual([]);
+
+  await page.reload();
+  await expect(lab.getByRole('status')).toContainText('4 / 4 recent records');
+  expect(await snapshot()).toEqual(before);
+});
