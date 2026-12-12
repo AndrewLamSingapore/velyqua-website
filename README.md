@@ -45,7 +45,7 @@ Authority Engine's live browser evidence pipeline captures its public production
 
 ## Run it
 
-Build prerequisites: Node.js 22 and Python 3.10+ (`python3` on PATH). The Python build controller runs the existing Next.js build; use `NEXT_EXPORT=1 npm run build` for static export. Use one build per checkout. If an interrupted export leaves `proxy.ts.static-export-disabled`, inspect it and restore the original `proxy.ts` before retrying; never delete an unreconciled file. Run `npm run test:build-controller` for the isolated lifecycle checks. The former Node controller remains temporarily as a rollback reference.
+Build prerequisites: Node.js 22 and Python 3.10+ (`python3` on PATH). The Python build controller runs the existing Next.js build; use `NEXT_EXPORT=1 npm run build` for static export. Use one build per checkout. If an interrupted export leaves `proxy.ts.static-export-disabled`, inspect it and restore the original `proxy.ts` before retrying; never delete an unreconciled file. Run `npm run test:build-controller` for the isolated lifecycle checks. The Python controller is the sole active build controller; the superseded Node implementation remains recoverable through Git history.
 
 ```bash
 npm install
