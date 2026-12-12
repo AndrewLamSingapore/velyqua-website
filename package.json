@@ -7,7 +7,8 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/build-hosted-or-export.mjs",
+    "build": "python3 scripts/build_hosted_or_export.py",
+    "test:build-controller": "python3 -m unittest discover -s scripts -p test_build_hosted_or_export.py -v",
     "start": "next start",
     "lint": "next typegen && tsc --noEmit"
   },

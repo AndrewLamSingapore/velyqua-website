@@ -1,0 +1,119 @@
+[
+  {
+    "offset": 0,
+    "uncertainty": 1,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      9,
+      11
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 0,
+    "uncertainty": 2,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      8,
+      12
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 0,
+    "uncertainty": 3,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      7,
+      13
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 2,
+    "uncertainty": 1,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      11,
+      13
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 2,
+    "uncertainty": 2,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      10,
+      14
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 2,
+    "uncertainty": 3,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      9,
+      15
+    ],
+    "overlap": true
+  },
+  {
+    "offset": 4,
+    "uncertainty": 1,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      13,
+      15
+    ],
+    "overlap": false
+  },
+  {
+    "offset": 4,
+    "uncertainty": 2,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      12,
+      16
+    ],
+    "overlap": false
+  },
+  {
+    "offset": 4,
+    "uncertainty": 3,
+    "reference": [
+      9,
+      11
+    ],
+    "comparison": [
+      11,
+      17
+    ],
+    "overlap": true
+  }
+]

@@ -2,6 +2,17 @@
 
 > 简体中文：[README.zh-CN.md](README.zh-CN.md)
 
+## First-time visitor
+
+This is the public product introduction for VELYQUA, not the aquarium application itself. It explains the care workflow, illustrates evidence coverage and links to the owning application.
+
+[Explore the product](https://velyqua-website.vercel.app/) · [Open the app](https://velyqua.vercel.app/) · [Owning application source](https://github.com/AndrewLamSingapore/velyqua)
+
+**What is established:** The website's illustrations are not live telemetry; tank records and care decisions belong to the separate application.
+
+[Browse the complete portfolio](https://github.com/AndrewLamSingapore#selected-projects).
+
+
 The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living Water"), built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **GSAP**. The hero uses original static aquascape artwork instead of continuous WebGL rendering; the unused legacy Three.js component and its dependencies have been retired from active source; the [original implementation](https://github.com/AndrewLamSingapore/velyqua-website/blob/7eb8e7c857f4d5440526fe46ebd78ff1fc902c5b/components/UnderwaterScene.tsx) remains in Git history.
 
 [**Explore VELYQUA**](https://velyqua-website.vercel.app/) · [**Open the aquarium app**](https://velyqua.vercel.app/) · [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
@@ -33,6 +44,8 @@ Authority Engine's live browser evidence pipeline captures its public production
 [Public CI history](https://github.com/AndrewLamSingapore/velyqua-website/actions) · [Reviewed source revision](https://github.com/AndrewLamSingapore/velyqua-website/tree/1cf8d6993a765a912339042842e559f3505395ba). Source, CI, deployment and independent outcomes are distinct. Public algorithms and tests are inspectable; private records, secrets and protected runtime contents remain protected. AI-assisted development is not a claim of unaided authorship.
 
 ## Run it
+
+Build prerequisites: Node.js 22 and Python 3.10+ (`python3` on PATH). The Python build controller runs the existing Next.js build; use `NEXT_EXPORT=1 npm run build` for static export. Use one build per checkout. If an interrupted export leaves `proxy.ts.static-export-disabled`, inspect it and restore the original `proxy.ts` before retrying; never delete an unreconciled file. Run `npm run test:build-controller` for the isolated lifecycle checks. The Python controller is the sole active build controller; the superseded Node implementation remains recoverable through Git history.
 
 ```bash
 npm install
