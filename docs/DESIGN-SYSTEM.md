@@ -14,7 +14,7 @@ The site treats the aquarium as a **living system**, not a dashboard. The visual
 - A single **bioluminescent cyan** (`#4AF0E3`, core `#00BFC7`) used sparingly as light — never as decoration.
 - **Elegant white** typography (`#F5FFFF` / `#EAF4F6`) with an **Instrument Serif italic** accent on one word per headline, for editorial warmth against the tech surfaces.
 - **Mono telemetry labels** (`IBM Plex Mono`) for eyebrows, metrics and honesty labels — the "scientific instrument" voice.
-- Distinctive moves instead of template tricks: a static underwater image, hairline grid panels, an animated signal marquee, and evidence labels on every data surface. No glassmorphism, no repetitive card grids.
+- Distinctive moves instead of template tricks: a static underwater image, hairline grid panels, and evidence labels on every data surface. No glassmorphism, no repetitive card grids.
 
 ## 2. Color tokens
 
@@ -52,14 +52,13 @@ Scale: hero `5xl → 7xl → 5.4rem`; section titles `4xl → 5xl`; card titles 
 ## 4. Spacing, layout & components
 
 - Max content width `78rem` (`max-w-site`), `px-6` mobile / `px-10` desktop; sections `py-24 → py-32`.
-- **Reusable primitives:** `Wordmark` (logo), `SectionHeading` (eyebrow + title + description), `Reveal` (scroll fade/rise), `Marquee` (signal strip), `panel` surface, `PhoneFrame` (device mock), `Fish` glyph.
-- **Page blueprint:** Hero → Manifesto → Signal marquee → How it works (4-step loop) → Aqua Now (monitoring dashboard) → Computer vision (research) → AI architecture (pipeline) → Digital twin (interactive) → Product showcase (3 app screens) → Trust/boundaries → Research roadmap → CTA → Footer.
+- **Reusable primitives:** `Wordmark` (logo), `SectionHeading` (eyebrow + title + description), `Reveal` (scroll fade/rise), `panel` surface, `PhoneFrame` (device mock), `Fish` glyph.
+- **Page blueprint:** Hero → Manifesto → How it works (4-step loop) → Aqua Now (monitoring dashboard) → Computer vision (research) → AI architecture (pipeline) → Digital twin (interactive) → Product showcase (3 app screens) → Trust/boundaries → Research roadmap → CTA → Footer.
 
 ## 5. Motion specification (GSAP)
 
 - **Hero intro:** fade + 26px rise, `power3.out`, 1.1s, 0.12 stagger.
 - **Scroll reveal:** fade + 34px rise, `power3.out`, 1s, `start: 'top 88%'`, once.
-- **Marquee:** `xPercent: -50`, 34s linear, infinite.
 - **Dashboard:** sparkline stroke draw (2s) and confidence-bar width (1.6s) on scroll.
 - **Architecture:** rail `scaleY` 1.4s + stage stagger 0.1.
 - **Hero scene:** original static WebP aquascape, with no continuous rendering. The former particle scene is retained in Git history.
