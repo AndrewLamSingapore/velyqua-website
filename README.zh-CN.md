@@ -89,7 +89,7 @@ npm run dev
 
 ```
 app/            布局、页面、globals.css、图标
-components/     Nav、Hero、Manifesto、Marquee、HowItWorks、
+components/     Nav、Hero、Manifesto、HowItWorks、
                 AquaNow、Vision、Architecture、DigitalTwin、Showcase、Trust、
                 Roadmap、CTA、Footer 及共享基础组件
 lib/gsap.ts     单一 GSAP + ScrollTrigger 注册点

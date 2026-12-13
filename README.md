@@ -58,7 +58,7 @@ Open [http://localhost:3000](http://localhost:3000). Production build: `npm run 
 
 - **Next.js 16** (App Router, React 19, TypeScript strict)
 - **Tailwind CSS 3.4** with design tokens in `tailwind.config.ts`
-- **GSAP 3** (ScrollTrigger) for scroll reveals, the marquee, sparkline and pipeline animations
+- **GSAP 3** (ScrollTrigger) for scroll reveals, sparkline and pipeline animations
 - Original optimised WebP aquascape hero, no WebGL required
 - **Local system typography** — display, body, monospaced data labels and editorial serif accents; no Google font fetch during build or runtime. Actual typefaces vary by operating system.
 
@@ -91,7 +91,7 @@ This repository is already connected to its existing Vercel project at `velyqua-
 
 ```
 app/            layout, page, globals.css, icon
-components/     Nav, Hero, Manifesto, Marquee, HowItWorks,
+components/     Nav, Hero, Manifesto, HowItWorks,
                 AquaNow, Vision, Architecture, DigitalTwin, Showcase, Trust,
                 Roadmap, CTA, Footer + shared primitives
 lib/gsap.ts     single GSAP + ScrollTrigger registration point
