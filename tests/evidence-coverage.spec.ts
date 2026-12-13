@@ -47,7 +47,7 @@ test('fictional evidence changes remain local and reset on reload', async ({ pag
   page.on('request', request => {
     const type = request.resourceType();
     if (type === 'xhr' || type === 'fetch' || !['GET', 'HEAD'].includes(request.method())) {
-      requests.push(type + ':' + request.method());
+      requests.push(type + ':' + request.method() + ':' + new URL(request.url()).origin + new URL(request.url()).pathname);
     }
   });
 

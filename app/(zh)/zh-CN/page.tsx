@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import aquascape from '@/assets/cinematic/aquascape.webp';
 import EvidenceCoverage from '@/components/EvidenceCoverage';
 import { site } from '@/lib/site';
@@ -19,8 +18,8 @@ export default function ChineseHome(){
  return <>
   <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-deep focus:p-4">跳至主要内容</a>
   <header className="border-b border-line bg-deep"><nav aria-label="主要导航" className="mx-auto flex max-w-site flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-10">
-    <Link href="/zh-CN" className="text-lg font-semibold text-foam">VELYQUA 维澜</Link>
-    <div className="flex flex-wrap items-center gap-4 text-sm text-cyan-soft"><a href="#features" className="inline-flex min-h-11 items-center">现有功能</a><a href="#evidence-coverage" className="inline-flex min-h-11 items-center">证据实验</a><a href="#research" className="inline-flex min-h-11 items-center">研究方向</a><Link href="/" lang="en" hrefLang="en" className="inline-flex min-h-11 items-center">English</Link></div>
+    <a href="/zh-CN" className="text-lg font-semibold text-foam">VELYQUA 维澜</a>
+    <div className="flex flex-wrap items-center gap-4 text-sm text-cyan-soft"><a href="#features" className="inline-flex min-h-11 items-center">现有功能</a><a href="#evidence-coverage" className="inline-flex min-h-11 items-center">证据实验</a><a href="#research" className="inline-flex min-h-11 items-center">研究方向</a><a href="/" lang="en" hrefLang="en" className="inline-flex min-h-11 items-center">English</a></div>
   </nav></header>
   <main id="main" tabIndex={-1}>
    <section className="relative isolate overflow-hidden bg-abyss">
@@ -41,6 +40,6 @@ export default function ChineseHome(){
    <section id="research" className="mx-auto max-w-site scroll-mt-8 px-5 py-16 sm:px-10"><p className="text-sm font-semibold text-cyan-glow">证据与研发边界</p><h2 className="mt-3 text-3xl font-semibold text-foam">验证未来的可能性</h2><div className="mt-6 grid gap-4 lg:grid-cols-3">{research.map(([title,description])=><article key={title} className="panel p-6"><p className="text-sm font-semibold text-cyan-soft">尚待验证</p><h3 className="mt-2 text-xl font-semibold text-foam">{title}</h3><p className="mt-2 text-ink/80">{description}</p></article>)}</div><p className="mt-6 text-ink/80">不将传感研究、诊断、动物福利成效或自动干预描述为已经证实的能力。真实检测、动物观察和饲养者判断仍然重要。</p></section>
    <section className="mx-auto max-w-site px-5 pb-16 sm:px-10"><div className="panel p-6 sm:p-10"><h2 className="text-2xl font-semibold text-foam">透明、可验证的技术</h2><p className="mt-3 text-ink/80">证据实验无需外部模型或账号。公开源码可供核查；真实用户数据、凭据与受保护记录不公开。中国大陆的实际网络可达性与服务条件仍需独立验证。</p><div className="mt-4 flex flex-wrap gap-4"><a href={site.appGithub} className="inline-flex min-h-11 items-center text-cyan-glow">应用源码（GitHub）</a><a href={site.github} className="inline-flex min-h-11 items-center text-cyan-glow">网站源码（GitHub）</a><a href={site.contact} className="inline-flex min-h-11 items-center text-cyan-glow">研发合作（现有联系页面）</a></div></div></section>
   </main>
-  <footer className="border-t border-line"><div className="mx-auto max-w-site px-5 py-8 text-sm text-ink/80 sm:px-10">VELYQUA 维澜 · 洞察微澜，守护水境。 <Link href="/" lang="en" className="ml-3 text-cyan-glow">English</Link></div></footer>
+  <footer className="border-t border-line"><div className="mx-auto max-w-site px-5 py-8 text-sm text-ink/80 sm:px-10">VELYQUA 维澜 · 洞察微澜，守护水境。 <a href="/" lang="en" className="ml-3 text-cyan-glow">English</a></div></footer>
  </>;
 }
