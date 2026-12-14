@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: 'VELYQUA — Intelligence for Living Water',
     description:
       'Observe subtle change. VELYQUA turns water tests, observations and care history into one calm, private picture of your aquarium.',
-    images: [{ url: `${site.url}/og.png`, width: 1200, height: 630, alt: 'VELYQUA — Intelligence for living water' }],
+    images: [{ url: `${site.url}/og.png`, width: 1200, height: 630, alt: 'VELYQUA wordmark and water symbol' }],
   },
   twitter: {
     card: 'summary_large_image',
