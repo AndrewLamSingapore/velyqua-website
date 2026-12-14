@@ -1,3 +1,5 @@
+[![VELYQUA](docs/repository-banner.svg)](https://velyqua-website.vercel.app/)
+
 # VELYQUA — Marketing & product site
 
 **Intelligence for living water.**
