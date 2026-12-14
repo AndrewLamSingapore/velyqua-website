@@ -1,5 +1,7 @@
 # VELYQUA — Marketing & product site
 
+**Intelligence for living water.**
+
 > 简体中文：[README.zh-CN.md](README.zh-CN.md)
 
 ## First-time visitor
