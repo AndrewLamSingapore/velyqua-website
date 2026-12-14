@@ -1,5 +1,7 @@
 # VELYQUA —— 营销与产品网站
 
+**活水智能。**
+
 > English: [README.md](README.md)
 
 ## 初次访问
