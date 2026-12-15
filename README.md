@@ -8,7 +8,7 @@
 
 ## First-time visitor
 
-This is the public product introduction for VELYQUA, not the aquarium application itself. It explains the care workflow, illustrates evidence coverage and links to the owning application.
+This is VELYQUA's public product website, separate from the aquarium record and care application. Explore the care workflow and change fictional record-availability states in the evidence-coverage exercise to see why missing measurements matter. Open the separate app to manage aquarium records.
 
 [Explore the product](https://velyqua-website.vercel.app/) · [Open the app](https://velyqua.vercel.app/) · [Owning application source](https://github.com/AndrewLamSingapore/velyqua)
 
