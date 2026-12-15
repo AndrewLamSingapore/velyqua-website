@@ -8,7 +8,7 @@
 
 ## 初次访问
 
-这是 VELYQUA（维澜）的公开产品网站，与水族记录及照护应用分开。了解照护流程，并在证据覆盖练习中改变虚构记录的可用状态，理解缺失测量的影响。管理鱼缸记录请打开独立应用。
+了解维澜如何帮助水族饲养者整理水质测试、日常观察和照护历史。先通过虚构记录练习了解缺失读数的影响，再打开独立应用管理自己的记录。
 
 [产品介绍](https://velyqua-website.vercel.app/) · [打开应用](https://velyqua.vercel.app/) · [应用源码](https://github.com/AndrewLamSingapore/velyqua)
 
