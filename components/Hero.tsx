@@ -16,13 +16,13 @@ export default function Hero() {
             Living water.<span className="block serif-accent text-cyan-glow">Clearer decisions.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-foam/90 sm:text-lg">
-            Know what changed. Keep water tests, observations and care history together in one private aquarium record.
+            Track what changes in your aquarium. Keep water tests, observations and care history together on your device.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a href={site.appUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center rounded-full bg-foam px-7 py-3 font-display text-base font-semibold text-abyss transition hover:bg-cyan-glow">Open VELYQUA</a>
             <a href="#how" className="inline-flex min-h-14 items-center rounded-full border border-foam/50 bg-abyss/60 px-6 py-3 font-display text-base font-semibold text-foam hover:border-cyan-glow">See how it works</a>
           </div>
-          <p className="mt-6 max-w-lg text-sm leading-relaxed text-foam">Manual-first · Guest records on this device · Private sync with an account</p>
+          <p className="mt-6 max-w-lg text-sm leading-relaxed text-foam">Manual records · No sign-in needed for guest mode · Account sync where configured</p>
           <p className="mt-3 text-sm text-foam/90">Conceptual aquascape artwork — not a live tank or camera feed.</p>
         </div>
       </div>
