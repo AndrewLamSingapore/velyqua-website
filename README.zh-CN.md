@@ -8,7 +8,7 @@
 
 ## 初次访问
 
-这是 VELYQUA（维澜）的公开产品介绍网站，而非水族应用本身。它说明照护流程、展示证据覆盖情况，并引导访客进入实际应用。
+这是 VELYQUA（维澜）的公开产品网站，与水族记录及照护应用分开。了解照护流程，并在证据覆盖练习中改变虚构记录的可用状态，理解缺失测量的影响。管理鱼缸记录请打开独立应用。
 
 [产品介绍](https://velyqua-website.vercel.app/) · [打开应用](https://velyqua.vercel.app/) · [应用源码](https://github.com/AndrewLamSingapore/velyqua)
 
