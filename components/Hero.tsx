@@ -21,6 +21,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a href={site.appUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center rounded-full bg-foam px-7 py-3 font-display text-base font-semibold text-abyss transition hover:bg-cyan-glow">Open VELYQUA</a>
             <a href="#how" className="inline-flex min-h-14 items-center rounded-full border border-foam/50 bg-abyss/60 px-6 py-3 font-display text-base font-semibold text-foam hover:border-cyan-glow">See how it works</a>
+            <a href="https://authority-engine-app.vercel.app/#builds" className="inline-flex min-h-14 items-center rounded-full border border-foam/50 bg-abyss/80 px-6 py-3 text-base font-semibold text-foam hover:border-cyan-glow xl:hidden">Explore the ecosystem</a>
           </div>
           <p className="mt-6 max-w-lg text-sm leading-relaxed text-foam">Manual records · No sign-in needed for guest mode · Account sync where configured</p>
           <p className="mt-3 text-sm text-foam/90">Conceptual aquascape artwork — not a live tank or camera feed.</p>
