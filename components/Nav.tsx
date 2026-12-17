@@ -11,6 +11,7 @@ const links = [
   { href: '#architecture', label: 'Architecture' },
   { href: '#showcase', label: 'Showcase' },
   { href: '#research', label: 'Research' },
+  { href: 'https://authority-engine-app.vercel.app/#builds', label: 'Ecosystem' },
 ];
 
 export default function Nav() {
@@ -34,12 +35,12 @@ export default function Nav() {
         <a href="#top" className="text-foam">
           <Wordmark />
         </a>
-        <div className="hidden items-center gap-7 lg:flex">
+        <div className="hidden items-center gap-4 xl:flex">
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="font-mono text-base tracking-normal text-muted transition hover:text-cyan-glow"
+              className="inline-flex min-h-11 items-center text-base tracking-normal text-muted transition hover:text-cyan-glow"
             >
               {l.label}
             </a>
@@ -58,7 +59,7 @@ export default function Nav() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="flex h-11 w-11 items-center justify-center rounded-lg border border-line text-foam lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-line text-foam xl:hidden"
             aria-label="Toggle menu"
             aria-controls="mobile-navigation"
             aria-expanded={open}
@@ -72,14 +73,14 @@ export default function Nav() {
         </div>
       </nav>
       {open ? (
-        <div id="mobile-navigation" className="border-t border-line/50 bg-abyss/95 px-6 py-5 backdrop-blur-md lg:hidden">
+        <div id="mobile-navigation" className="border-t border-line/50 bg-abyss/95 px-6 py-5 backdrop-blur-md xl:hidden">
           <div className="flex flex-col gap-4">
             {links.map((l) => (
               <a
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="font-mono text-base tracking-normal text-ink/80"
+                className="inline-flex min-h-11 items-center text-base tracking-normal text-ink/80"
               >
                 {l.label}
               </a>
