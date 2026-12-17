@@ -26,8 +26,9 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
-      - run: npm run test:build-controller
-      - run: python3 -m unittest discover -s scripts -p test_measurement_agreement.py -v
+      - name: Verify build controller and science fixtures (both modes)
+        if: matrix.export == '0'
+        run: npm run test:build-controller
       - name: Verify generated science fixtures
         run: python3 scripts/generate_measurement_agreement.py --check
       - run: npm ci
