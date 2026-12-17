@@ -19,7 +19,7 @@ export default function ChineseHome(){
   <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-deep focus:p-4">跳至主要内容</a>
   <header className="border-b border-line bg-deep"><nav aria-label="主要导航" className="mx-auto flex max-w-site flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-10">
     <a href="/zh-CN" className="text-lg font-semibold text-foam">VELYQUA 维澜</a>
-    <div className="flex flex-wrap items-center gap-4 text-sm text-cyan-soft"><a href="#features" className="inline-flex min-h-11 items-center">现有功能</a><a href="#evidence-coverage" className="inline-flex min-h-11 items-center">证据实验</a><a href="#research" className="inline-flex min-h-11 items-center">研究方向</a><a href="/" lang="en" hrefLang="en" className="inline-flex min-h-11 items-center">English</a></div>
+    <div className="flex flex-wrap items-center gap-4 text-sm text-cyan-soft"><a href="#features" className="inline-flex min-h-11 items-center">现有功能</a><a href="#evidence-coverage" className="inline-flex min-h-11 items-center">证据实验</a><a href="#research" className="inline-flex min-h-11 items-center">研究方向</a><a href="https://authority-engine-app.vercel.app/?lang=zh#builds" className="inline-flex min-h-11 items-center text-base">探索生态系统</a><a href="/" lang="en" hrefLang="en" className="inline-flex min-h-11 items-center">English</a></div>
   </nav></header>
   <main id="main" tabIndex={-1}>
    <section className="relative isolate overflow-hidden bg-abyss">
