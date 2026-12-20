@@ -22,9 +22,8 @@ export default function Reveal({
     const ctx = gsap.context(() => {
       gsap.fromTo(
         el,
-        { autoAlpha: 0, y },
+        { y },
         {
-          autoAlpha: 1,
           y: 0,
           duration: 1,
           delay,
