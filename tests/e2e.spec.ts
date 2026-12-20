@@ -65,7 +65,7 @@ test.describe('VELYQUA unified marketing site', () => {
 });
 
 test('public editorial sections remain visible in both languages', async ({ page }) => {
-  for (const route of ['/', '/zh']) {
+  for (const route of ['/', '/zh-CN']) {
     const response = await page.goto(route);
     expect(response?.ok(), route).toBeTruthy();
     await expect(page.locator('h1').first()).toBeVisible();
