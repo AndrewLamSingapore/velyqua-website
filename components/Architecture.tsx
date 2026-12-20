@@ -38,9 +38,8 @@ export default function Architecture() {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         '[data-stage]',
-        { autoAlpha: 0, x: -24 },
+        { x: -24 },
         {
-          autoAlpha: 1,
           x: 0,
           duration: 0.7,
           stagger: 0.1,
