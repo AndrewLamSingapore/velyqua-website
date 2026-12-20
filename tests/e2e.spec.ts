@@ -17,7 +17,7 @@ test.describe('VELYQUA unified marketing site', () => {
       await expect(page.locator(`a[href="${href}"]`).first()).toBeAttached();
     }
     for (const id of ['how', 'aqua-now', 'vision', 'architecture', 'twin', 'showcase', 'research']) {
-      await expect(page.locator(`#${id}`)).toBeAttached();
+      await expect(page.locator(`#${id}`)).toBeVisible();
     }
 
     const open = page.locator('a', { hasText: 'Open VELYQUA' }).first();
@@ -62,4 +62,22 @@ test.describe('VELYQUA unified marketing site', () => {
     const link = page.locator('a', { hasText: 'Follow the build' });
     await expect(link).toHaveAttribute('href', /github\.com/);
   });
+});
+
+test('public editorial sections remain visible in both languages', async ({ page }) => {
+  for (const route of ['/', '/zh']) {
+    const response = await page.goto(route);
+    expect(response?.ok(), route).toBeTruthy();
+    await expect(page.locator('h1').first()).toBeVisible();
+    await expect(page.locator('main details')).toHaveCount(0);
+    const concealed = await page.locator('main').evaluate(root => Array.from(root.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,label')).filter(el => {
+      if (!el.textContent?.trim() || el.closest('svg,.sr-only,.visually-hidden')) return false;
+      for (let n: Element | null = el; n; n = n.parentElement) {
+        const s = getComputedStyle(n);
+        if (n.hasAttribute('hidden') || n.getAttribute('aria-hidden') === 'true' || s.display === 'none' || ['hidden','collapse'].includes(s.visibility) || s.contentVisibility === 'hidden' || Number(s.opacity) === 0) return true;
+      }
+      return false;
+    }).map(el => el.textContent?.trim().slice(0,100)));
+    expect(concealed, route).toEqual([]);
+  }
 });
