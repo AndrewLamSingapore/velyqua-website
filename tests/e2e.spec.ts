@@ -81,3 +81,15 @@ test('public editorial sections remain visible in both languages', async ({ page
     expect(concealed, route).toEqual([]);
   }
 });
+
+test('one responsive artwork and real exercise link in each locale', async ({ page }) => {
+  for (const route of ['/', '/zh-CN']) {
+    await page.goto(route);
+    await expect(page.locator('#top h1')).toHaveCount(1);
+    await expect(page.locator('#top .velyqua-hero-art img')).toHaveCount(1);
+    await expect(page.locator('#top figcaption')).toBeVisible();
+    await expect(page.locator('#top a[href="#evidence-coverage"]')).toBeVisible();
+    await expect(page.locator('#evidence-coverage')).toHaveCount(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+  }
+});
