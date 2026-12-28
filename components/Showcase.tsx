@@ -25,21 +25,22 @@ export default function Showcase() {
               A <span className="serif-accent text-cyan-glow">quieter</span> way to keep water
             </>
           }
-          description="Three capabilities available today in the VELYQUA web app. These illustrative interface mock-ups use fictional data, not live readings or actual screenshots."
+          description="Illustrative views of manual record workflows. These fictional examples are not live readings or actual screenshots."
         />
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <Reveal delay={0}>
             <PhoneFrame label="AQUA NOW · CURRENT STATE">
               <div className="space-y-3">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="font-mono text-[9px] tracking-[0.18em] text-muted">AQUA NOW</span>
-                  <span className="rounded-full border border-cyan-glow/40 bg-cyan-glow/10 px-2 py-0.5 font-mono text-[8px] tracking-[0.12em] text-cyan-glow">ALL CLEAR</span>
+                  <span className="rounded-full border border-amber/40 bg-deep px-2 py-0.5 font-mono text-[9px] text-amber">MORE INFORMATION NEEDED</span>
                 </div>
                 <div className="rounded-xl border border-line/60 bg-deep p-4">
                   <p className="font-mono text-[9px] tracking-[0.16em] text-muted">LATEST</p>
                   <p className="mt-1 font-display text-2xl font-semibold text-foam">pH 6.8</p>
-                  <p className="mt-1 font-mono text-[9px] text-cyan-soft/70">stable · 2 h ago</p>
+                  <p className="mt-1 font-mono text-[9px] text-cyan-soft/70">Example · 2 h ago</p>
                 </div>
+                <p className="text-xs text-foam">Ammonia, nitrite and nitrate readings are missing.</p>
                 {[
                   ['Dissolved O₂', '7.2 mg/L'],
                   ['Temperature', '25.4 °C'],

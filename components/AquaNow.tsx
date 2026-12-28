@@ -5,10 +5,10 @@ import { gsap } from '@/lib/gsap';
 import SectionHeading from './SectionHeading';
 
 const metrics = [
-  { label: 'pH', value: '6.8', delta: 'stable', tone: 'text-cyan-glow' },
-  { label: 'Dissolved O₂', value: '7.2', unit: 'mg/L', delta: 'on track', tone: 'text-cyan-glow' },
-  { label: 'Temperature', value: '25.4', unit: '°C', delta: 'in range', tone: 'text-cyan-glow' },
-  { label: 'TDS', value: '142', unit: 'ppm', delta: 'steady', tone: 'text-cyan-glow' },
+  { label: 'pH', value: '6.8', delta: 'example reading', tone: 'text-cyan-glow' },
+  { label: 'Dissolved O₂', value: '7.2', unit: 'mg/L', delta: 'example reading', tone: 'text-cyan-glow' },
+  { label: 'Temperature', value: '25.4', unit: '°C', delta: 'example reading', tone: 'text-cyan-glow' },
+  { label: 'TDS', value: '142', unit: 'ppm', delta: 'example reading', tone: 'text-cyan-glow' },
 ];
 
 export default function AquaNow() {
@@ -22,11 +22,6 @@ export default function AquaNow() {
         '[data-spark]',
         { strokeDashoffset: 1 },
         { strokeDashoffset: 0, duration: 2, ease: 'power2.out', scrollTrigger: { trigger: root, start: 'top 70%', once: true } },
-      );
-      gsap.fromTo(
-        '[data-bar]',
-        { width: 0 },
-        { width: '82%', duration: 1.6, ease: 'power3.out', delay: 0.3, scrollTrigger: { trigger: root, start: 'top 70%', once: true } },
       );
     }, root);
     return () => ctx.revert();
@@ -54,13 +49,13 @@ export default function AquaNow() {
           </div>
 
           <div className="panel overflow-hidden shadow-panel">
-            <div className="relative flex items-center justify-between border-b border-line/60 px-6 py-4">
+            <div className="relative flex flex-wrap items-center justify-between gap-2 border-b border-line/60 px-6 py-4">
               <div className="flex items-center gap-3">
                 <span className="animate-pulse-glow h-2 w-2 rounded-full bg-cyan-glow" />
                 <span className="font-mono text-[11px] tracking-[0.22em] text-ink/80">AQUA NOW · EXAMPLE</span>
               </div>
-              <span className="rounded-full border border-cyan-glow/40 bg-cyan-glow/10 px-3 py-1 font-mono text-[10px] tracking-[0.16em] text-cyan-glow">
-                EXAMPLE: ALL CLEAR
+              <span className="rounded-full border border-amber/40 bg-deep px-3 py-1 font-mono text-[10px] tracking-[0.08em] text-amber">
+                MORE INFORMATION NEEDED
               </span>
             </div>
 
@@ -74,7 +69,7 @@ export default function AquaNow() {
                       <span className={`font-display text-3xl font-semibold ${m.tone}`}>{m.value}</span>
                       {m.unit ? <span className="font-mono text-xs text-muted">{m.unit}</span> : null}
                     </div>
-                    <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-cyan-soft/60">▲ {m.delta}</p>
+                    <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-cyan-soft/60">{m.delta}</p>
                   </div>
                 ))}
               </div>
@@ -107,13 +102,8 @@ export default function AquaNow() {
               </div>
 
               <div className="border-t border-line/60 p-6">
-                <div className="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                  <span>Confidence</span>
-                  <span className="text-cyan-glow">High · readings fresh · 2 h ago</span>
-                </div>
-                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line/60">
-                  <div data-bar className="h-full rounded-full gradient-cyan" style={{ width: '82%' }} />
-                </div>
+                <p className="font-mono text-xs uppercase text-amber">Limited evidence</p>
+                <p className="mt-2 text-sm text-foam">Ammonia, nitrite and nitrate readings are missing. These fictional observations cannot establish an all-clear state.</p>
               </div>
             </div>
 

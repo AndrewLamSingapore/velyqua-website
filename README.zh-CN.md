@@ -21,7 +21,7 @@
 
 [**了解 VELYQUA**](https://velyqua-website.vercel.app/) · [**打开水族应用**](https://velyqua.vercel.app/) · [**架构决策**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**作品集与联系**](https://authority-engine-app.vercel.app/velyqua)
 
-网站以真实产品为基础：它呈现已交付的能力（Aqua Now、Quick Update、Tank Memory、Try a Change），并明确标注研究方向（计算机视觉、精准水产养殖），而不是把计划当作产品来展示。
+网站以真实产品为基础：它展示当前原型流程（Aqua Now、Quick Update、Tank Memory 和虚构变化情景），并明确标注研究方向（计算机视觉、精准水产养殖），而不是把计划当作产品来展示。
 
 本仓库是统一 VELYQUA 体验的**营销界面**。实际的水族应用位于 [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua)，并通过本网站的 `NEXT_PUBLIC_APP_URL` 访问。
 
@@ -93,7 +93,7 @@ npm run dev
 
 ```
 app/            布局、页面、globals.css、图标
-components/     Nav、Hero、Manifesto、HowItWorks、
+components/     Nav、Hero、HowItWorks、
                 AquaNow、Vision、Architecture、DigitalTwin、Showcase、Trust、
                 Roadmap、CTA、Footer 及共享基础组件
 lib/gsap.ts     单一 GSAP + ScrollTrigger 注册点

@@ -3,16 +3,16 @@ import SectionHeading from './SectionHeading';
 
 const stages = [
   {
-    tag: 'SHIPPED',
+    tag: 'CURRENT PROTOTYPE',
     tone: 'border-cyan-glow/40 bg-cyan-glow/10 text-cyan-glow',
     title: 'Freshwater aquariums',
-    desc: 'Aqua Now, Quick Update, Tank Memory and Try a Change — a complete manual-first record of your tank, live in the web app.',
+    desc: 'Manual water tests, observations, care history and explainable care states. Change scenarios illustrate estimates; owner workflow acceptance remains separate.',
   },
   {
     tag: 'IN RESEARCH',
     tone: 'border-cyan-soft/40 bg-cyan-soft/10 text-cyan-soft',
     title: 'Sensor-fusion prototype',
-    desc: 'Testing whether low-cost continuous pH, temperature and conductivity — fused with reference chemistry — predicts risk earlier than periodic testing alone.',
+    desc: 'The research protocol asks whether low-cost continuous pH, temperature and conductivity — fused with reference chemistry — predicts risk earlier than periodic testing alone.',
   },
   {
     tag: 'RESEARCH DIRECTION',
@@ -33,7 +33,7 @@ export default function Roadmap() {
               From living rooms to <span className="serif-accent text-cyan-glow">living waters</span>
             </>
           }
-          description="One honest progression: ship what works, research what might, and never label a plan as a product."
+          description="Current prototype capabilities and research directions."
         />
         <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line/50 bg-line/40 lg:grid-cols-3">
           {stages.map((s, i) => (

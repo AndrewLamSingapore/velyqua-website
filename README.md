@@ -21,7 +21,7 @@ The cinematic product website for **VELYQUA 维澜** ("Intelligence for Living W
 
 [**Architecture decisions**](https://github.com/AndrewLamSingapore/velyqua/blob/main/docs/ARCHITECTURE_DECISIONS.md) · [**Portfolio and contact**](https://authority-engine-app.vercel.app/velyqua)
 
-The site is grounded in the real product: it presents the shipped capabilities (Aqua Now, Quick Update, Tank Memory, Try a Change) and clearly labels research directions (computer vision, precision aquaculture) rather than presenting plans as products.
+The site is grounded in the real product: it illustrates current prototype workflows (Aqua Now, Quick Update, Tank Memory and fictional change scenarios) and clearly labels research directions (computer vision, precision aquaculture) rather than presenting plans as products.
 
 This repository is the **marketing surface** of the unified VELYQUA experience. The working aquarium application lives in [`AndrewLamSingapore/velyqua`](https://github.com/AndrewLamSingapore/velyqua) and is reached from this site at `NEXT_PUBLIC_APP_URL`.
 
@@ -89,7 +89,7 @@ This repository is already connected to its existing Vercel project at `velyqua-
 
 ```
 app/            layout, page, globals.css, icon
-components/     Nav, Hero, Manifesto, HowItWorks,
+components/     Nav, Hero, HowItWorks,
                 AquaNow, Vision, Architecture, DigitalTwin, Showcase, Trust,
                 Roadmap, CTA, Footer + shared primitives
 lib/gsap.ts     single GSAP + ScrollTrigger registration point
