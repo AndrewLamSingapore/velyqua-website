@@ -93,3 +93,19 @@ test('one responsive artwork and real exercise link in each locale', async ({ pa
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
   }
 });
+
+
+test('fictional nitrogen-incomplete examples do not claim all clear or fabricated confidence', async ({ page }) => {
+  await page.goto('/');
+  for (const id of ['aqua-now', 'showcase']) {
+    const example = page.locator('#' + id);
+    await expect(example.getByText('MORE INFORMATION NEEDED', { exact: true })).toBeVisible();
+    await expect(example.getByText(/Ammonia, nitrite and nitrate readings are missing/)).toBeVisible();
+    await expect(example.getByText('ALL CLEAR', { exact: true })).toHaveCount(0);
+  }
+  await expect(page.locator('#aqua-now [data-bar]')).toHaveCount(0);
+  await expect(page.getByText('CURRENT WEB PROTOTYPE', { exact: true })).toBeVisible();
+  await page.goto('/zh-CN');
+  await expect(page.getByText('当前网页原型', { exact: true })).toBeVisible();
+  await expect(page.getByText(/已配置的版本支持账号同步/)).toBeVisible();
+});

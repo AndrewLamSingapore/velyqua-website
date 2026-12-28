@@ -5,9 +5,9 @@ const commitments = [
   ['Gets more careful as evidence weakens', 'Missing or stale critical data lowers confidence instead of producing false reassurance.'],
   ['Never diagnoses disease', 'VELYQUA supports investigation and care decisions. It does not prescribe treatment or diagnose.'],
   ['Simulations never become records', 'An estimate stays labelled as an estimate until you record the real action yourself.'],
-  ['Private and local-first', 'Guest records stay on the current device. Signed-in users can use private account-scoped sync and JSON export.'],
-  ['Manual-first by design', 'No sensor is required. Manual tests, observations and care history are complete on their own.'],
-  ['Explainable by default', 'Every result shows its reasons, assumptions and limits — you understand the why, not just the what.'],
+  ['Private and local-first', 'Guest records stay on the current device. Account-scoped sync and export depend on configured builds. Native durability and account isolation remain subject to verification.'],
+  ['Manual-first by design', 'No sensor is required. Manual water tests, observations and care history do not require sensors.'],
+  ['Explainable by default', 'Care rules are designed to show reasons and limitations.'],
 ];
 
 export default function Trust() {

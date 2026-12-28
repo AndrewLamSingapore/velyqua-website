@@ -6,11 +6,11 @@ import SectionHeading from './SectionHeading';
 
 const stages = [
   { n: '01', title: 'Capture', desc: 'Record manual tests, observations and care actions. Additional capture methods remain research or development unless verified.' },
-  { n: '02', title: 'Event ledger', desc: 'Saved first, locally. A deterministic outbox means no partial saves and no silent loss.' },
+  { n: '02', title: 'Event ledger', desc: 'Local-first storage is designed to preserve confirmed updates. Native recovery and durability remain under qualification.' },
   {
     n: '03',
     title: 'Freshwater digital twin',
-    desc: 'Tank, water, care, livestock, plants, equipment, photos and build history in one private model.',
+    desc: 'A tank record model for water tests, observations and care. Not every modeled record has a complete capture or editing workflow.',
   },
   {
     n: '04',
@@ -20,7 +20,7 @@ const stages = [
   {
     n: '05',
     title: 'Rules, risks & simulations',
-    desc: 'Transparent freshwater rules, trend reasoning and no-action baselines — every result with its reasons attached.',
+    desc: 'Transparent freshwater rules, trend reasoning and no-action baselines — with reason and evidence labels.',
   },
   {
     n: '06',
@@ -67,13 +67,13 @@ export default function Architecture() {
         <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <SectionHeading
-              eyebrow="AI architecture"
+              eyebrow="Decision architecture"
               title={
                 <>
                   From a single tap to a <span className="serif-accent text-cyan-glow">quiet</span> next step
                 </>
               }
-              description="Every observation flows through the same governed pipeline. The digital twin updates from your records; rules and estimates stay explainable; control stays with you."
+              description="Recorded observations feed explainable care rules. The keeper remains responsible for decisions."
             />
             <p className="mt-8 font-mono text-[11px] leading-relaxed tracking-[0.12em] text-muted">
               CAPTURE → LEDGER → TWIN → CONFIDENCE → RULES → PRIORITY

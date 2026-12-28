@@ -6,7 +6,7 @@ const features=[
  ['水质记录','手动记录水质检测结果，集中查看变化。'],
  ['日常观察','记录鱼类表现和照护活动，将观察与检测数据区分。'],
  ['照护历史','保留鱼缸历史，查看已记录的维护与变化。'],
- ['变化预览','使用可解释的算术估计比较假设变化；不替代实际检测或饲养判断。'],
+ ['变化预览','通过虚构情景演示算术估计；实际照护流程仍需验收，不替代实际检测或饲养判断。'],
 ];
 const research=[
  ['传感融合','研究方向：结合连续 pH、温度及电导率与参考化学检测，验证是否可更早发现风险。'],
@@ -24,7 +24,7 @@ export default function ChineseHome(){
    <Hero locale="zh-CN"/>
    <EvidenceCoverage locale="zh-CN"/>
    <section id="features" className="mx-auto max-w-site scroll-mt-8 px-5 py-16 sm:px-10">
-    <p className="text-sm font-semibold text-cyan-glow">当前产品能力</p><h2 className="mt-3 text-3xl font-semibold text-foam">从记录到可解释的判断</h2><p className="mt-3 max-w-2xl text-ink/80">维澜以淡水鱼缸的手动记录为基础。应用界面与实际记录由独立产品维护；此中文介绍不意味着整个应用已经完成中文化。</p>
+    <p className="text-sm font-semibold text-cyan-glow">当前网页原型</p><h2 className="mt-3 text-3xl font-semibold text-foam">从记录到可解释的判断</h2><p className="mt-3 max-w-2xl text-ink/80">维澜以淡水鱼缸的手动记录为基础。访客记录保存在当前设备，请勿在评估期间输入敏感或无法恢复的记录。应用界面与实际记录由独立产品维护；此中文介绍不意味着整个应用已经完成中文化。</p>
     <div className="mt-6 grid gap-4 sm:grid-cols-2">{features.map(([title,description])=><article key={title} className="panel p-6"><h3 className="text-xl font-semibold text-foam">{title}</h3><p className="mt-2 text-ink/80">{description}</p></article>)}</div>
    </section>
    <section id="research" className="mx-auto max-w-site scroll-mt-8 px-5 py-16 sm:px-10"><p className="text-sm font-semibold text-cyan-glow">证据与研发边界</p><h2 className="mt-3 text-3xl font-semibold text-foam">验证未来的可能性</h2><div className="mt-6 grid gap-4 lg:grid-cols-3">{research.map(([title,description])=><article key={title} className="panel p-6"><p className="text-sm font-semibold text-cyan-soft">尚待验证</p><h3 className="mt-2 text-xl font-semibold text-foam">{title}</h3><p className="mt-2 text-ink/80">{description}</p></article>)}</div><p className="mt-6 text-ink/80">不将传感研究、诊断、动物福利成效或自动干预描述为已经证实的能力。真实检测、动物观察和饲养者判断仍然重要。</p></section>

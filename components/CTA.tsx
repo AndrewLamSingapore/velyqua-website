@@ -15,7 +15,7 @@ export default function CTA() {
                 Bring VELYQUA to <span className="serif-accent text-glow text-cyan-glow">your</span> water.
               </h2>
               <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-ink/65">
-                Start a private record of your tank today. No sensors required. Your data stays yours.
+                Explore the freshwater web prototype without sensors. Guest records stay on this device; avoid sensitive or irreplaceable records during evaluation.
               </p>
               <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
                 <a
@@ -35,7 +35,6 @@ export default function CTA() {
                   Follow the build
                 </a>
               </div>
-              <p className="mt-8 font-mono text-[10px] tracking-[0.2em] text-muted">BUILD IN PUBLIC · LABEL REALITY CORRECTLY</p>
             </div>
           </div>
         </Reveal>

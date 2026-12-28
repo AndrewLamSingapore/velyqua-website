@@ -10,7 +10,7 @@ const steps = [
   {
     n: '02',
     title: 'Compare',
-    desc: 'Every reading is placed against time, context and your own tank baseline — not a one-size threshold.',
+    desc: 'Review recorded tests and their timing, keeping missing or uncertain evidence visible.',
   },
   {
     n: '03',
@@ -20,7 +20,7 @@ const steps = [
   {
     n: '04',
     title: 'Learn',
-    desc: 'A private memory of your water lets patterns surface over weeks. No streaks, feeds or attention traps.',
+    desc: 'Review past observations and care records for changes over time.',
   },
 ];
 
@@ -35,7 +35,7 @@ export default function HowItWorks() {
               Observe → Compare → <span className="serif-accent text-cyan-glow">Respond</span> → Learn
             </>
           }
-          description="Four quiet steps replace guesswork with a running, private understanding of your water."
+          description="Four steps to organize observations and support a keeper’s judgment."
         />
         <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line/50 bg-line/40 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
