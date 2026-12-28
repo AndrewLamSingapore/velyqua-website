@@ -9,7 +9,7 @@ export default function Hero({ locale = 'en' }: { locale?: 'en' | 'zh-CN' }) {
       <div className={`mx-auto grid max-w-site items-center gap-8 px-6 pb-12 sm:px-10 lg:grid-cols-2 lg:gap-12 lg:pb-20 ${zh ? 'pt-12 lg:pt-20' : 'pt-32 lg:pt-36'}`}>
         <div className="min-w-0">
           <p className="eyebrow mb-5">{zh ? '维澜 · 水生环境智能' : 'VELYQUA 维澜 — intelligence for living water'}</p>
-          <h1 className="display text-[clamp(2.6rem,5vw,4.5rem)] leading-[1.08] text-foam">
+          <h1 aria-label={zh ? '洞察微澜，守护水境。' : undefined} className="display text-[clamp(2.6rem,5vw,4.5rem)] leading-[1.08] text-foam">
             {zh ? '洞察微澜，' : 'Living water.'}<span className="block text-cyan-glow">{zh ? '守护水境。' : 'Clearer decisions.'}</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-foam/90 sm:text-lg">
