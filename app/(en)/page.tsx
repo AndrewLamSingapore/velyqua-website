@@ -19,10 +19,10 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <EvidenceCoverage />
         <Manifesto />
         <HowItWorks />
         <AquaNow />
-        <EvidenceCoverage />
         <Vision />
         <Architecture />
         <DigitalTwin />
