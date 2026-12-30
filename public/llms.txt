@@ -5,6 +5,7 @@
 ## Public navigation
 - [English product introduction](https://velyqua-website.vercel.app/)
 - [中文产品介绍](https://velyqua-website.vercel.app/zh-CN)
+- [Public aquarium application](https://velyqua.vercel.app/)
 - [Owning source, tests and limitations](https://github.com/AndrewLamSingapore/velyqua-website)
 - [Portfolio evidence and contact](https://authority-engine-app.vercel.app/)
 
