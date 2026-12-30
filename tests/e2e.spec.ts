@@ -93,3 +93,22 @@ test('one responsive artwork and real exercise link in each locale', async ({ pa
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
   }
 });
+
+test('both locales identify the same creator and software while retaining local canonicals', async ({ page }) => {
+  for (const route of ['/', '/zh-CN']) {
+    await page.goto(route);
+    await expect(page).toHaveTitle(route === '/' ? /Freshwater Aquarium Care & Research/ : /淡水鱼缸照护与研究/);
+    await expect(page.locator('html')).toHaveAttribute('lang', route === '/' ? 'en' : 'zh-CN');
+    const canonical = new URL((await page.locator('link[rel="canonical"]').getAttribute('href'))!);
+    expect(canonical.protocol).toBe('https:');
+    expect(canonical.pathname).toBe(route);
+    for (const [language, target] of [['en', '/'], ['zh-CN', '/zh-CN']]) {
+      const alternate = page.locator(`link[rel="alternate"][hreflang="${language}"]`);
+      await expect(alternate).toHaveCount(1);
+      expect(new URL((await alternate.getAttribute('href'))!).href).toBe(new URL(target, canonical.origin).href);
+    }
+    const data = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!);
+    expect(data.author['@id']).toBe('https://authority-engine-app.vercel.app/#andrew-lam');
+    expect(data.about['@id']).toBe('https://velyqua.vercel.app/#software');
+  }
+});
