@@ -112,3 +112,9 @@ test('both locales identify the same creator and software while retaining local 
     expect(data.about['@id']).toBe('https://velyqua.vercel.app/#software');
   }
 });
+
+test('Google ownership verification file is served publicly without modification', async ({ request }) => {
+  const response = await request.get('/googleaae2737458b66300.html', { maxRedirects: 0 });
+  expect(response.status()).toBe(200);
+  expect(await response.text()).toBe("google-site-verification: googleaae2737458b66300.html");
+});
