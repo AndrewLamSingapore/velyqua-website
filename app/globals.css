@@ -1,3 +1,4 @@
+@import "../lib/vendor/task-feedback/feedback.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
