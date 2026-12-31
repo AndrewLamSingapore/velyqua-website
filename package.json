@@ -7,10 +7,11 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "python3 scripts/build_hosted_or_export.py",
+    "build": "npm run check:feedback && python3 scripts/build_hosted_or_export.py",
     "test:build-controller": "python3 -m unittest discover -s scripts -p 'test_*.py' -v",
     "start": "next start",
-    "lint": "next typegen && tsc --noEmit"
+    "lint": "npm run check:feedback && next typegen && tsc --noEmit",
+    "check:feedback": "node lib/vendor/task-feedback/verify.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

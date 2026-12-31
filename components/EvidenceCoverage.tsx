@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import {TaskFeedback} from '@/lib/vendor/task-feedback/react.mjs';
 import { site } from '@/lib/site';
 import MeasurementAgreement from './MeasurementAgreement';
 
@@ -37,11 +38,10 @@ export default function EvidenceCoverage({ locale = 'en' }: { locale?: 'en' | 'z
               </label>
             ))}
           </div>
-          <div role="status" aria-live="polite" className="mt-6 rounded-xl border border-line/60 bg-deep/60 p-4">
-            <p className="font-display text-2xl text-cyan-glow">{recent} / 4 {t('recent records','项近期记录')}</p>
-            <p className="mt-2 text-ink/80">{stale} {t('stale','项过期')} · {missing} {t('missing','项缺失')}</p>
-            <p className="mt-2 text-ink/70">{recent === 4 ? t('All four fictional records are marked recent. This does not establish aquarium safety.','四项虚构记录均标记为近期，但这不能证明鱼缸安全。') : t('Some fictional evidence is incomplete or stale. Do not treat missing evidence as reassurance.','部分虚构证据缺失或过期。不能把缺少证据视为安全保证。')}</p>
-          </div>
+          <TaskFeedback state="completed" locale={locale}
+            label={t('Fictional evidence summary','虚构证据汇总')}
+            result={`${recent} / 4 ${t('recent records','项近期记录')} · ${stale} ${t('stale','项过期')} · ${missing} ${t('missing','项缺失')}`}
+            detail={recent === 4 ? t('All four fictional records are marked recent. This does not establish aquarium safety.','四项虚构记录均标记为近期，但这不能证明鱼缸安全。') : t('Some fictional evidence is incomplete. Review the missing or stale records.','部分虚构证据不完整，请检查缺失或过期记录。')} />
           <p className="mt-4 text-sm text-ink/65">{t("Nothing is sent or saved by this exercise. For actual water records and the owning decision rules, open the separate VELYQUA application.","本练习不会发送或保存记录。真实水质记录和照护规则请使用独立的维澜应用。")}</p>
           <a className="mt-4 inline-block rounded-full border border-cyan-glow px-5 py-3 text-cyan-glow" href={site.appUrl}>{t("Open the aquarium application ↗","打开维澜应用（现有界面）↗")}</a>
           <MeasurementAgreement locale={locale} />
